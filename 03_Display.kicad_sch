@@ -225,7 +225,7 @@
       (on_board yes)
       (property "Reference" "U26" (at 0 16.51 0) (effects (font (size 1.27 1.27))))
       (property "Value" "TM1640" (at 0 13.97 0) (effects (font (size 1.27 1.27))))
-      (property "Footprint" "DRC_Power:SOP-28_8.4x18.16mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (property "Footprint" "Package_SO:SOP-28_8.4x18.16mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Datasheet" "https://akizukidenshi.com/goodsaffix/TM1640_V1.0_EN.PDF" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (symbol
@@ -552,7 +552,7 @@
     (uuid "caff31b5-302e-5a35-bf4f-1a430d7cdf5c")
     (property "Reference" "U10" (at 31.75 22.86 0) (effects (font (size 1.13 1.13))))
     (property "Value" "TM1640 / SOP28" (at 31.75 24.8285 0) (effects (font (size 1.13 1.13))))
-    (property "Footprint" "DRC_Power:SOP-28_8.4x18.16mm_P1.27mm" (at 48.26 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_SO:SOP-28_8.4x18.16mm_P1.27mm" (at 48.26 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://akizukidenshi.com/goodsaffix/TM1640_V1.0_EN.PDF"
@@ -783,7 +783,7 @@
     (uuid "49e55115-f6de-577b-bb8c-b4f772a3f9e9")
     (property "Reference" "C61" (at 33.02 110.6805 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "47u / 10V" (at 33.02 112.649 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_1210_3225Metric" (at 30.48 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 30.48 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.murata.com/en-us/products/capacitor/mlcc"
@@ -815,7 +815,7 @@
     (uuid "43d76b58-a256-5a66-94b9-de78925b2d7f")
     (property "Reference" "C62" (at 57.15 110.6805 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "100n / 50V" (at 57.15 112.649 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_0603_1608Metric" (at 54.61 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 54.61 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 54.61 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 54.61 111.76 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "CC0603KRX7R9BB104" (at 54.61 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -881,7 +881,7 @@
     (uuid "79690b71-ee0f-5a68-9493-2a849e0b0726")
     (property "Reference" "R61" (at 33.02 136.0805 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "10k 1%" (at 33.02 138.049 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 30.48 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 30.48 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 30.48 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 30.48 137.16 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710KL" (at 30.48 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -909,7 +909,7 @@
     (uuid "0917616b-1c8f-5e41-8b58-a60f6a053961")
     (property "Reference" "R62" (at 57.15 136.0805 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "10k 1%" (at 57.15 138.049 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 54.61 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 54.61 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 54.61 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 54.61 137.16 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710KL" (at 54.61 137.16 0) (effects (font (size 1.27 1.27)) (hide yes)))

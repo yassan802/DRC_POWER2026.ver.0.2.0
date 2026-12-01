@@ -102,7 +102,7 @@
       (on_board yes)
       (property "Reference" "J" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
       (property "Value" "B2P-VH(LF)(SN)" (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
-      (property "Footprint" "DRC_Power:JST_VH_B2P-VH_1x02_P3.96mm_Vertical" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (property "Footprint" "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property
         "Description"
@@ -380,7 +380,7 @@
       (on_board yes)
       (property "Reference" "U" (at 0 23.78 0) (effects (font (size 1.27 1.27))))
       (property "Value" "LM5060MMX/NOPB" (at 0 20.78 0) (effects (font (size 1.27 1.27))))
-      (property "Footprint" "DRC_Power:MSOP-10_3x3mm_P0.5mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm5060.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Description" "LM5060MMX_NOPB" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (symbol
@@ -477,7 +477,7 @@
       (on_board yes)
       (property "Reference" "U" (at 0 16.16 0) (effects (font (size 1.27 1.27))))
       (property "Value" "LM66100DCKR" (at 0 13.16 0) (effects (font (size 1.27 1.27))))
-      (property "Footprint" "DRC_Power:SOT-363_SC-70-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm66100.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Description" "LM66100DCKR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (symbol
@@ -542,7 +542,7 @@
       (on_board yes)
       (property "Reference" "U" (at 0 18.7 0) (effects (font (size 1.27 1.27))))
       (property "Value" "LMR51610XDBVR" (at 0 15.7 0) (effects (font (size 1.27 1.27))))
-      (property "Footprint" "DRC_Power:SOT-23-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51610.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (property "Description" "LMR51610XDBVR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
       (symbol
@@ -608,7 +608,7 @@
       (property "Value" "LTV-817S-TA1-C" (at 0 5.08 0) (effects (font (size 1.27 1.27)) (justify left)))
       (property
         "Footprint"
-        "DRC_Power:SMDIP-4_W9.53mm"
+        "Package_DIP:SMDIP-4_W9.53mm"
         (at -5.08 -5.08 0)
         (effects (font (size 1.27 1.27) (italic yes)) (justify left) (hide yes))
       )
@@ -1448,7 +1448,7 @@
     (uuid "076d655a-9170-5ed4-a291-d37cc8e942f5")
     (property "Reference" "C14" (at 237.49 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "3300u / 50V DNP" (at 237.49 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:CP_Radial_D18.0mm_P7.50mm" (at 237.49 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm" (at 237.49 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.rubycon.co.jp/wp-content/uploads/catalog-aluminum/PX.pdf"
@@ -1475,7 +1475,7 @@
     (uuid "087e2e24-53d2-58b9-b66a-a7e7b65b5901")
     (property "Reference" "R1" (at 78.74 52.2605 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "10 1%" (at 78.74 54.229 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 76.2 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 76.2 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 76.2 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 76.2 53.34 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710RL" (at 76.2 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1498,7 +1498,7 @@
     (uuid "099bf2c2-2e1a-5f78-a0f7-549ff3280730")
     (property "Reference" "C11" (at 167.64 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "10u / 50V" (at 167.64 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 167.64 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 167.64 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://product.samsungsem.com/mlcc/CL31A106KBHNNNE.do"
@@ -1542,7 +1542,7 @@
     (uuid "112dce54-7d45-5dbe-9c47-78e5761e4ac3")
     (property "Reference" "R18" (at 264.16 70.0405 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "10k 1%" (at 264.16 72.009 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0805_2012Metric" (at 261.62 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 261.62 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 261.62 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 261.62 71.12 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0805FR-0710KL" (at 261.62 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1616,7 +1616,7 @@
     (uuid "1767137b-aaa7-52ea-9f13-3e4b7cfccf93")
     (property "Reference" "C13" (at 222.25 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "3300u / 50V" (at 222.25 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:CP_Radial_D18.0mm_P7.50mm" (at 222.25 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm" (at 222.25 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.rubycon.co.jp/wp-content/uploads/catalog-aluminum/PX.pdf"
@@ -1660,7 +1660,7 @@
     (uuid "1aa5b972-a1bb-5f8f-9262-c55079a23d99")
     (property "Reference" "R14" (at 167.64 85.217 0) (effects (font (size 1.02 1.02)) (justify right)))
     (property "Value" "9.1k 1%" (at 167.64 87.1855 0) (effects (font (size 1.02 1.02)) (justify right)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 170.18 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 170.18 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 170.18 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 170.18 86.36 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-079K1L" (at 170.18 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1683,7 +1683,7 @@
     (uuid "21e2b499-a5a8-5369-b7ed-8a11f7abe2c8")
     (property "Reference" "U5" (at 260.35 121.666 0) (effects (font (size 0.94 0.94))))
     (property "Value" "LTV-817S-TA1-C" (at 260.35 123.6345 0) (effects (font (size 0.94 0.94))))
-    (property "Footprint" "DRC_Power:SMDIP-4_W9.53mm" (at 260.35 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_DIP:SMDIP-4_W9.53mm" (at 260.35 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://optoelectronics.liteon.com/" (at 260.35 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 260.35 130.81 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LTV-817S-TA1-C" (at 260.35 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1707,7 +1707,7 @@
     (uuid "22bf9bd2-3814-5ceb-a9ec-c4f44ca0eed5")
     (property "Reference" "C4" (at 105.41 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "3300u / 50V DNP" (at 105.41 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:CP_Radial_D18.0mm_P7.50mm" (at 105.41 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm" (at 105.41 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.rubycon.co.jp/wp-content/uploads/catalog-aluminum/PX.pdf"
@@ -1751,7 +1751,7 @@
     (uuid "259dc011-8ff8-5db1-9c7b-b8f558f1c794")
     (property "Reference" "R12" (at 196.215 66.294 0) (effects (font (size 1 1)) (justify right)))
     (property "Value" "10k 1%" (at 196.215 68.2625 0) (effects (font (size 1 1)) (justify right)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 205.74 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 205.74 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 205.74 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 205.74 67.31 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710KL" (at 205.74 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1836,7 +1836,7 @@
     (uuid "2fc3ca8c-2ff8-5e1d-9824-9f4b6ac4605e")
     (property "Reference" "C23" (at 97.79 127.381 90) (effects (font (size 1.02 1.02))))
     (property "Value" "100n / 50V" (at 97.79 129.3495 90) (effects (font (size 1.02 1.02))))
-    (property "Footprint" "DRC_Power:C_0603_1608Metric" (at 97.79 132.08 90) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 97.79 132.08 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 97.79 132.08 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 97.79 132.08 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "CC0603KRX7R9BB104" (at 97.79 132.08 90) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1893,7 +1893,7 @@
     (uuid "3071d60a-0da3-5e0a-8a0c-202bf0204dd7")
     (property "Reference" "R16" (at 247.65 76.3905 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "4.7k 1%" (at 247.65 78.359 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 245.11 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 245.11 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 245.11 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 245.11 77.47 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-074K7L" (at 245.11 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1950,7 +1950,7 @@
     (uuid "32592d2a-5205-524f-b8f1-ebbd147e86d0")
     (property "Reference" "R5" (at 48.26 94.107 0) (effects (font (size 1.02 1.02)) (justify right)))
     (property "Value" "10k 1%" (at 48.26 96.0755 0) (effects (font (size 1.02 1.02)) (justify right)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 50.8 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 50.8 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 50.8 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 50.8 95.25 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710KL" (at 50.8 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1973,7 +1973,7 @@
     (uuid "33dbaeac-71c4-51a4-9fdd-f3b773165d85")
     (property "Reference" "R4" (at 35.56 85.217 0) (effects (font (size 1.02 1.02)) (justify right)))
     (property "Value" "9.1k 1%" (at 35.56 87.1855 0) (effects (font (size 1.02 1.02)) (justify right)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 38.1 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 38.1 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 38.1 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 38.1 86.36 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-079K1L" (at 38.1 86.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -1996,7 +1996,7 @@
     (uuid "34efb29e-e770-5bd0-89e7-ffb18be3f7df")
     (property "Reference" "J4" (at 151.13 26.67 0) (effects (font (size 1.06 1.06)) (justify right)))
     (property "Value" "XT60PW-M / INPUT" (at 151.13 28.6385 0) (effects (font (size 1.06 1.06)) (justify right)))
-    (property "Footprint" "DRC_Power:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal" (at 156.21 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal" (at 156.21 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.tme.eu/Document/b13629717d44ae038681dba08d18c0b6/XT60PW-M.pdf"
@@ -2040,7 +2040,7 @@
     (uuid "36153878-4425-58b1-9b12-9e32293be4c5")
     (property "Reference" "R2" (at 64.135 66.294 0) (effects (font (size 1 1)) (justify right)))
     (property "Value" "10k 1%" (at 64.135 68.2625 0) (effects (font (size 1 1)) (justify right)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 73.66 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 73.66 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 73.66 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 73.66 67.31 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710KL" (at 73.66 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2065,7 +2065,7 @@
     (property "Value" "3S SELECT 6S" (at 48.26 115.6335 0) (effects (font (size 1.06 1.06))))
     (property
       "Footprint"
-      "DRC_Power:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
+      "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
       (at 48.26 121.92 0)
       (effects (font (size 1.27 1.27)) (hide yes))
     )
@@ -2142,7 +2142,7 @@
     (uuid "3bbd7b4c-2682-57b2-b154-d502573ce7b1")
     (property "Reference" "U3" (at 73.66 133.985 0) (effects (font (size 1.1 1.1))))
     (property "Value" "LMR51610XDBVR" (at 73.66 135.9535 0) (effects (font (size 1.1 1.1))))
-    (property "Footprint" "DRC_Power:SOT-23-6" (at 73.66 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 73.66 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51610.pdf" (at 73.66 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 73.66 146.05 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LMR51610XDBVR" (at 73.66 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2185,7 +2185,7 @@
     (uuid "408745ae-00c5-54c4-9235-4f076d71e584")
     (property "Reference" "R22" (at 107.95 171.831 90) (effects (font (size 1.02 1.02))))
     (property "Value" "22.1k 1%" (at 107.95 173.7995 90) (effects (font (size 1.02 1.02))))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 107.95 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 107.95 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 107.95 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 107.95 176.53 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0722K1L" (at 107.95 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2225,7 +2225,7 @@
     (uuid "461ccff1-b416-5a85-aa86-693265ffcd87")
     (property "Reference" "C6" (at 105.41 94.1705 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "2.2u / 10V" (at 105.41 96.139 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_0805_2012Metric" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.murata.com/en-us/products/capacitor/mlcc"
@@ -2286,7 +2286,7 @@
     (uuid "50aed396-6058-56f9-8573-7a9bf34eef33")
     (property "Reference" "J1" (at 19.05 26.67 0) (effects (font (size 1.06 1.06)) (justify right)))
     (property "Value" "XT60PW-M / INPUT" (at 19.05 28.6385 0) (effects (font (size 1.06 1.06)) (justify right)))
-    (property "Footprint" "DRC_Power:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal" (at 24.13 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal" (at 24.13 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.tme.eu/Document/b13629717d44ae038681dba08d18c0b6/XT60PW-M.pdf"
@@ -2364,7 +2364,7 @@
     (uuid "615443ab-2f57-5442-a550-a92d34c394a1")
     (property "Reference" "R11" (at 210.82 52.2605 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "10 1%" (at 210.82 54.229 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 208.28 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 208.28 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 208.28 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 208.28 53.34 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710RL" (at 208.28 53.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2387,7 +2387,7 @@
     (uuid "61d9e0bf-47ee-5bc0-9ed5-0169a817aebb")
     (property "Reference" "C25" (at 137.16 161.925 0) (effects (font (size 0.97 0.97))))
     (property "Value" "22u / 25V" (at 137.16 163.8935 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 137.16 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 137.16 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://product.samsungsem.com/mlcc/CL31A226KAHNNNE.do"
@@ -2433,7 +2433,7 @@
     (uuid "643d35ba-ab0e-5756-8ba9-76be0de6649a")
     (property "Reference" "J2" (at 120.65 26.67 0) (effects (font (size 1.06 1.06)) (justify left)))
     (property "Value" "XT60PW-F / OUTPUT" (at 120.65 28.6385 0) (effects (font (size 1.06 1.06)) (justify left)))
-    (property "Footprint" "DRC_Power:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal" (at 128.27 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal" (at 128.27 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.tme.eu/Document/1191bc2fa3aee3c446e5a895fd8f7983/XT60PW-F.pdf"
@@ -2512,7 +2512,7 @@
     (uuid "7460ddf7-205e-5720-bf3e-12a8e838e421")
     (property "Reference" "J6" (at 262.89 45.72 0) (effects (font (size 0.93 0.93)) (justify left)))
     (property "Value" "XT30PW-F / P_LIGHT" (at 262.89 47.6885 0) (effects (font (size 0.93 0.93)) (justify left)))
-    (property "Footprint" "DRC_Power:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal" (at 260.35 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal" (at 260.35 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.china-amass.net/" (at 260.35 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 260.35 49.53 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "XT30PW-F" (at 260.35 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2540,7 +2540,7 @@
     (uuid "7ac65001-e402-5bf1-99e0-b322fdcc7620")
     (property "Reference" "C27" (at 191.77 162.052 0) (effects (font (size 0.97 0.97))))
     (property "Value" "4.7u / 10V" (at 191.77 164.0205 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_0603_1608Metric" (at 191.77 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 191.77 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.murata.com/en-us/products/capacitor/mlcc"
@@ -2567,7 +2567,7 @@
     (uuid "8128a7ed-f5ee-51d6-9b83-33c03c2f1856")
     (property "Reference" "C12" (at 181.61 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "10u / 50V" (at 181.61 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 181.61 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 181.61 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://product.samsungsem.com/mlcc/CL31A106KBHNNNE.do"
@@ -2594,7 +2594,7 @@
     (uuid "82a4b14c-75fd-50eb-b448-435d26833d5f")
     (property "Reference" "R13" (at 172.72 67.5005 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "110k 1%" (at 172.72 69.469 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 170.18 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 170.18 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 170.18 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 170.18 68.58 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-07110KL" (at 170.18 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2634,7 +2634,7 @@
     (uuid "8442726e-9989-5d81-9cfa-eb0176f77f86")
     (property "Reference" "R24" (at 238.76 145.161 90) (effects (font (size 1.02 1.02))))
     (property "Value" "1.5k 1%" (at 238.76 147.1295 90) (effects (font (size 1.02 1.02))))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 238.76 149.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 238.76 149.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 238.76 149.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 238.76 149.86 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-071K5L" (at 238.76 149.86 90) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2674,7 +2674,7 @@
     (uuid "87caec6b-32a7-5b6b-bac1-2fb37c51b5bf")
     (property "Reference" "C26" (at 149.86 161.925 0) (effects (font (size 0.97 0.97))))
     (property "Value" "100n / 50V" (at 149.86 163.8935 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_0603_1608Metric" (at 149.86 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 149.86 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 149.86 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 149.86 153.67 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "CC0603KRX7R9BB104" (at 149.86 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2748,7 +2748,7 @@
     (uuid "8ad5ad4a-f34b-5f86-a3d8-e3376d34f603")
     (property "Reference" "R6" (at 115.57 76.3905 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "4.7k 1%" (at 115.57 78.359 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 113.03 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 113.03 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 113.03 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 113.03 77.47 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-074K7L" (at 113.03 77.47 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2771,7 +2771,7 @@
     (uuid "8b0760af-44fd-5d08-9c3e-0c2b20f48249")
     (property "Reference" "R23" (at 238.76 123.571 90) (effects (font (size 1.02 1.02))))
     (property "Value" "2.4k 1%" (at 238.76 125.5395 90) (effects (font (size 1.02 1.02))))
-    (property "Footprint" "DRC_Power:R_0805_2012Metric" (at 238.76 128.27 90) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 238.76 128.27 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 238.76 128.27 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 238.76 128.27 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0805FR-072K4L" (at 238.76 128.27 90) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2794,7 +2794,7 @@
     (uuid "8b111934-41ae-5ed1-abf3-beb90251743c")
     (property "Reference" "D4" (at 264.16 77.6605 90) (effects (font (size 1.02 1.02)) (justify right)))
     (property "Value" "LTST-C190KRKT" (at 264.16 79.629 90) (effects (font (size 1.02 1.02)) (justify right)))
-    (property "Footprint" "DRC_Power:LED_0603_1608Metric" (at 261.62 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 261.62 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://optoelectronics.liteon.com/" (at 261.62 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 261.62 78.74 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LTST-C190KRKT" (at 261.62 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2832,7 +2832,7 @@
     (uuid "9344a14d-7ab3-5f4b-bba7-378b9ff33e31")
     (property "Reference" "C21" (at 24.13 150.0505 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "4.7u / 50V" (at 24.13 152.019 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 21.59 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 21.59 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.fenghua.com/" (at 21.59 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 21.59 151.13 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "1206B475K500NT" (at 21.59 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2872,7 +2872,7 @@
     (uuid "97680338-7a9b-5512-bb27-773abc70c2e1")
     (property "Reference" "R21" (at 130.81 171.831 90) (effects (font (size 1.02 1.02))))
     (property "Value" "118k 1%" (at 130.81 173.7995 90) (effects (font (size 1.02 1.02))))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 130.81 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 130.81 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 130.81 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 130.81 176.53 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-07118KL" (at 130.81 176.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2896,7 +2896,7 @@
     (uuid "98601c01-892c-5ae0-bd60-21ebc7e0385e")
     (property "Reference" "J5" (at 252.73 26.67 0) (effects (font (size 1.06 1.06)) (justify left)))
     (property "Value" "XT60PW-F / OUTPUT" (at 252.73 28.6385 0) (effects (font (size 1.06 1.06)) (justify left)))
-    (property "Footprint" "DRC_Power:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal" (at 260.35 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_AMASS:AMASS_XT60PW-F_1x02_P7.20mm_Horizontal" (at 260.35 39.37 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.tme.eu/Document/1191bc2fa3aee3c446e5a895fd8f7983/XT60PW-F.pdf"
@@ -2940,7 +2940,7 @@
     (uuid "9a896d03-0b73-51a1-8f6b-e17a5ebe5a4b")
     (property "Reference" "C22" (at 38.1 150.0505 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "100n / 50V" (at 38.1 152.019 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_0603_1608Metric" (at 35.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 35.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 35.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 35.56 151.13 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "CC0603KRX7R9BB104" (at 35.56 151.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2963,7 +2963,7 @@
     (uuid "9cd065a7-e0a9-5dba-948a-380154b21508")
     (property "Reference" "D1" (at 132.08 77.6605 90) (effects (font (size 1.02 1.02)) (justify right)))
     (property "Value" "LTST-C190KRKT" (at 132.08 79.629 90) (effects (font (size 1.02 1.02)) (justify right)))
-    (property "Footprint" "DRC_Power:LED_0603_1608Metric" (at 129.54 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 129.54 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://optoelectronics.liteon.com/" (at 129.54 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 129.54 78.74 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LTST-C190KRKT" (at 129.54 78.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -2984,7 +2984,7 @@
     (uuid "9e5b0c87-8964-5f98-bc00-da17aeb6db88")
     (property "Reference" "C16" (at 237.49 94.1705 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "2.2u / 10V" (at 237.49 96.139 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_0805_2012Metric" (at 234.95 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 234.95 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.murata.com/en-us/products/capacitor/mlcc"
@@ -3011,7 +3011,7 @@
     (uuid "a065379c-2c5c-57ae-813c-5f8cb1dc7966")
     (property "Reference" "C24" (at 124.46 161.925 0) (effects (font (size 0.97 0.97))))
     (property "Value" "22u / 25V" (at 124.46 163.8935 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 124.46 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 124.46 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://product.samsungsem.com/mlcc/CL31A226KAHNNNE.do"
@@ -3056,7 +3056,7 @@
     (uuid "aa5a1bb4-4688-5de3-a98d-f12a1443c2ef")
     (property "Reference" "R8" (at 132.08 70.0405 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "10k 1%" (at 132.08 72.009 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0805_2012Metric" (at 129.54 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0805_2012Metric" (at 129.54 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 129.54 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 129.54 71.12 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0805FR-0710KL" (at 129.54 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3147,7 +3147,7 @@
     (uuid "ba943128-bca9-5dcc-9594-3b1804a952c4")
     (property "Reference" "C5" (at 93.98 64.9605 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "220n / 100V" (at 93.98 66.929 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 91.44 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 91.44 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.kemet.com/" (at 91.44 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 91.44 66.04 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "C1206C224K1RACTU" (at 91.44 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3221,7 +3221,7 @@
     (uuid "cc1aa965-323f-5b84-96a5-0a6e1b343f30")
     (property "Reference" "J3" (at 130.81 45.72 0) (effects (font (size 0.93 0.93)) (justify left)))
     (property "Value" "XT30PW-F / P_LIGHT" (at 130.81 47.6885 0) (effects (font (size 0.93 0.93)) (justify left)))
-    (property "Footprint" "DRC_Power:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal" (at 128.27 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal" (at 128.27 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.china-amass.net/" (at 128.27 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 128.27 49.53 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "XT30PW-F" (at 128.27 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3249,7 +3249,7 @@
     (uuid "cf20f51e-a0b7-5550-8f15-25c34664559d")
     (property "Reference" "C7" (at 54.61 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "100n / 50V" (at 54.61 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_0603_1608Metric" (at 54.61 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 54.61 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 54.61 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 54.61 44.45 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "CC0603KRX7R9BB104" (at 54.61 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3272,7 +3272,7 @@
     (uuid "d1bbc569-a543-5a88-b4f2-4d50d8e6248d")
     (property "Reference" "U1" (at 79.375 100.33 0) (effects (font (size 1.07 1.07))))
     (property "Value" "LM5060MMX/NOPB" (at 79.375 102.2985 0) (effects (font (size 1.07 1.07))))
-    (property "Footprint" "DRC_Power:MSOP-10_3x3mm_P0.5mm" (at 76.2 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm" (at 76.2 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm5060.pdf" (at 76.2 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 76.2 83.82 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LM5060MMX/NOPB" (at 76.2 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3301,7 +3301,7 @@
     (uuid "d1edca48-e796-52f7-8d64-d36e1f0c142b")
     (property "Reference" "C15" (at 226.06 64.9605 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "220n / 100V" (at 226.06 66.929 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 223.52 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 223.52 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.kemet.com/" (at 223.52 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 223.52 66.04 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "C1206C224K1RACTU" (at 223.52 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3323,7 +3323,7 @@
     (uuid "d2e2f79e-f26a-5686-9c6d-57de45559db2")
     (property "Reference" "U6" (at 260.35 142.748 0) (effects (font (size 0.94 0.94))))
     (property "Value" "LTV-817S-TA1-C" (at 260.35 144.7165 0) (effects (font (size 0.94 0.94))))
-    (property "Footprint" "DRC_Power:SMDIP-4_W9.53mm" (at 260.35 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_DIP:SMDIP-4_W9.53mm" (at 260.35 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://optoelectronics.liteon.com/" (at 260.35 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 260.35 152.4 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LTV-817S-TA1-C" (at 260.35 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3347,7 +3347,7 @@
     (uuid "d38ccec4-550e-5462-97aa-8713e802531d")
     (property "Reference" "C28" (at 205.74 162.052 0) (effects (font (size 0.97 0.97))))
     (property "Value" "47u / 10V" (at 205.74 164.0205 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_1210_3225Metric" (at 205.74 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1210_3225Metric" (at 205.74 153.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.murata.com/en-us/products/capacitor/mlcc"
@@ -3374,7 +3374,7 @@
     (uuid "d59aefb4-f4d3-5d17-ae2d-de1934112317")
     (property "Reference" "R15" (at 180.34 94.107 0) (effects (font (size 1.02 1.02)) (justify right)))
     (property "Value" "10k 1%" (at 180.34 96.0755 0) (effects (font (size 1.02 1.02)) (justify right)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 182.88 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 182.88 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 182.88 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 182.88 95.25 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0710KL" (at 182.88 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3397,7 +3397,7 @@
     (uuid "d6db02a2-b098-50ac-82ed-e0656959f22f")
     (property "Reference" "C3" (at 90.17 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "3300u / 50V" (at 90.17 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:CP_Radial_D18.0mm_P7.50mm" (at 90.17 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm" (at 90.17 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://www.rubycon.co.jp/wp-content/uploads/catalog-aluminum/PX.pdf"
@@ -3424,7 +3424,7 @@
     (uuid "d89b57af-c1f3-55ba-b052-4bb99c936d29")
     (property "Reference" "C17" (at 195.58 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "100n / 50V" (at 195.58 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_0603_1608Metric" (at 195.58 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 195.58 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 195.58 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 195.58 44.45 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "CC0603KRX7R9BB104" (at 195.58 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3465,7 +3465,7 @@
     (uuid "e149b068-c30b-5dc6-83a6-5c327da6e688")
     (property "Reference" "J7" (at 217.17 114.935 0) (effects (font (size 0.96 0.96)) (justify right)))
     (property "Value" "EMG / B2P-VH(LF)(SN)" (at 217.17 116.9035 0) (effects (font (size 0.96 0.96)) (justify right)))
-    (property "Footprint" "DRC_Power:JST_VH_B2P-VH_1x02_P3.96mm_Vertical" (at 218.44 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical" (at 218.44 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eVH.pdf" (at 218.44 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 218.44 125.73 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "B2P-VH(LF)(SN)" (at 218.44 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3573,7 +3573,7 @@
     (uuid "f3c04010-c987-5357-b940-2ec8f990735e")
     (property "Reference" "U2" (at 211.455 100.33 0) (effects (font (size 1.07 1.07))))
     (property "Value" "LM5060MMX/NOPB" (at 211.455 102.2985 0) (effects (font (size 1.07 1.07))))
-    (property "Footprint" "DRC_Power:MSOP-10_3x3mm_P0.5mm" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm5060.pdf" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 208.28 83.82 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LM5060MMX/NOPB" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3619,7 +3619,7 @@
     (uuid "f7d6ea20-a043-5f13-aba0-930b3b972aaf")
     (property "Reference" "C1" (at 39.37 56.261 0) (effects (font (size 0.97 0.97))))
     (property "Value" "22u / 25V" (at 39.37 58.2295 0) (effects (font (size 0.97 0.97))))
-    (property "Footprint" "DRC_Power:C_1206_3216Metric" (at 39.37 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Capacitor_SMD:C_1206_3216Metric" (at 39.37 44.45 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Datasheet"
       "https://product.samsungsem.com/mlcc/CL31A226KAHNNNE.do"
@@ -3647,7 +3647,7 @@
     (uuid "f83d5644-dd86-53b4-aecf-8768b5cfd703")
     (property "Reference" "R3" (at 40.64 67.5005 0) (effects (font (size 1.02 1.02)) (justify left)))
     (property "Value" "51.1k 1%" (at 40.64 69.469 0) (effects (font (size 1.02 1.02)) (justify left)))
-    (property "Footprint" "DRC_Power:R_0603_1608Metric" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.yageo.com/en/ProductSearch" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 38.1 68.58 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "RC0603FR-0751K1L" (at 38.1 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
@@ -3670,7 +3670,7 @@
     (uuid "fbebf839-ac81-54a9-88ec-f221b8e8b19d")
     (property "Reference" "U4" (at 171.45 133.985 0) (effects (font (size 1.09 1.09))))
     (property "Value" "LM66100DCKR" (at 171.45 135.9535 0) (effects (font (size 1.09 1.09))))
-    (property "Footprint" "DRC_Power:SOT-363_SC-70-6" (at 171.45 148.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6" (at 171.45 148.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm66100.pdf" (at 171.45 148.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 171.45 148.59 0) (effects (font (size 1.27 1.27))))
     (property "MPN" "LM66100DCKR" (at 171.45 148.59 0) (effects (font (size 1.27 1.27)) (hide yes)))

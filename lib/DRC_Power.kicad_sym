@@ -716,7 +716,7 @@
     (property "Value" "LTV-817S-TA1-C" (at 0 5.08 0) (effects (font (size 1.27 1.27)) (justify left)))
     (property
       "Footprint"
-      "DRC_Power:SMDIP-4_W9.53mm"
+      "Package_DIP:SMDIP-4_W9.53mm"
       (at -5.08 -5.08 0)
       (effects (font (size 1.27 1.27) (italic yes)) (justify left) (hide yes))
     )
@@ -846,7 +846,7 @@
     (on_board yes)
     (property "Reference" "J" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
     (property "Value" "B2P-VH(LF)(SN)" (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "DRC_Power:JST_VH_B2P-VH_1x02_P3.96mm_Vertical" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property
       "Description"
@@ -887,7 +887,7 @@
     (on_board yes)
     (property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
     (property "Value" "TSW-106-07-G-S" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "DRC_Power:PinHeader_1x06_P2.54mm_Vertical" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "Generic connector, single row, 01x06, script generated" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "ki_locked" "" (at 0 0 0) (effects (font (size 1.27 1.27))))
@@ -965,7 +965,7 @@
     (on_board yes)
     (property "Reference" "U" (at -20.32 54.102 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
     (property "Value" "R7FA4M1AB3CFM#AA0" (at -20.32 -55.88 0) (effects (font (size 1.27 1.27)) (justify left bottom)))
-    (property "Footprint" "DRC_Power:LQFP-64_10x10mm_P0.5mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (justify bottom) (hide yes)))
+    (property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (justify bottom) (hide yes)))
     (property
       "Datasheet"
       "https://www.renesas.com/en/document/dst/ra4m1-group-datasheet"
@@ -1654,7 +1654,7 @@
     (on_board yes)
     (property "Reference" "U26" (at 0 16.51 0) (effects (font (size 1.27 1.27))))
     (property "Value" "TM1640" (at 0 13.97 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "DRC_Power:SOP-28_8.4x18.16mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_SO:SOP-28_8.4x18.16mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://akizukidenshi.com/goodsaffix/TM1640_V1.0_EN.PDF" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (symbol
@@ -1893,7 +1893,7 @@
     (on_board yes)
     (property "Reference" "U" (at 0 23.78 0) (effects (font (size 1.27 1.27))))
     (property "Value" "LM5060MMX/NOPB" (at 0 20.78 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "DRC_Power:MSOP-10_3x3mm_P0.5mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm5060.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "LM5060MMX_NOPB" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (symbol
@@ -1988,7 +1988,7 @@
     (on_board yes)
     (property "Reference" "U" (at 0 18.7 0) (effects (font (size 1.27 1.27))))
     (property "Value" "LMR51610XDBVR" (at 0 15.7 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "DRC_Power:SOT-23-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51610.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "LMR51610XDBVR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (symbol
@@ -2051,7 +2051,7 @@
     (on_board yes)
     (property "Reference" "U" (at 0 16.16 0) (effects (font (size 1.27 1.27))))
     (property "Value" "LM66100DCKR" (at 0 13.16 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "DRC_Power:SOT-363_SC-70-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm66100.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "LM66100DCKR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (symbol
@@ -2114,7 +2114,7 @@
     (on_board yes)
     (property "Reference" "U" (at 0 21.24 0) (effects (font (size 1.27 1.27))))
     (property "Value" "TMUX2821DSGR" (at 0 18.24 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "DRC_Power:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Footprint" "Package_SON:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmux2821.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Description" "TMUX2821DSGR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (symbol
