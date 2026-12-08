@@ -3522,6 +3522,12 @@
 		(uuid "ecc39436-02f0-55c0-bfc6-9b98d2cbee63")
 	)
 	(junction
+		(at 271.78 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f25e498a-cbf3-49cc-93d1-69d54c99660e")
+	)
+	(junction
 		(at 35.56 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3702,16 +3708,6 @@
 			(type default)
 		)
 		(uuid "1fc8bb44-6816-5d3c-ab4f-c34d62524e11")
-	)
-	(wire
-		(pts
-			(xy 50.8 87.63) (xy 50.8 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ff6d751-05ff-5be3-976e-b1df828defb2")
 	)
 	(wire
 		(pts
@@ -4655,7 +4651,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 133.35) (xy 271.78 160.02)
+			(xy 271.78 133.35) (xy 271.78 142.24)
 		)
 		(stroke
 			(width 0)
@@ -4825,16 +4821,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 87.63) (xy 182.88 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b85f8acf-71d7-55cd-8165-19cacd234f4b")
-	)
-	(wire
-		(pts
 			(xy 33.02 36.83) (xy 39.37 36.83)
 		)
 		(stroke
@@ -4985,23 +4971,13 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 160.02) (xy 274.32 160.02)
+			(xy 271.78 142.24) (xy 275.59 142.24)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c8504966-5c37-5e23-b14e-16be44f08bcb")
-	)
-	(wire
-		(pts
-			(xy 182.88 97.79) (xy 182.88 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8afdbaa-18ad-5d26-8093-90c71c6855e3")
 	)
 	(wire
 		(pts
@@ -5365,6 +5341,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 147.32) (xy 271.78 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b90379-58ba-4ed4-bf28-f17cdddf6faa")
+	)
+	(wire
+		(pts
 			(xy 161.29 36.83) (xy 165.1 36.83)
 		)
 		(stroke
@@ -5402,16 +5388,6 @@
 			(type default)
 		)
 		(uuid "f64200d6-ff96-5604-9993-bf0dd154e4c3")
-	)
-	(wire
-		(pts
-			(xy 50.8 97.79) (xy 50.8 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f648d617-06f2-5e4f-bf22-3e17c445c276")
 	)
 	(wire
 		(pts
@@ -5565,7 +5541,7 @@
 	)
 	(global_label "MAIN_EN"
 		(shape output)
-		(at 274.32 160.02 0)
+		(at 275.59 142.24 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -5574,7 +5550,7 @@
 		)
 		(uuid "30f3c7a3-017a-5667-b891-a9d88248bccc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 160.02 0)
+			(at 275.59 142.24 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7341,69 +7317,6 @@
 		)
 	)
 	(symbol
-		(lib_id "DRC_Power:GND")
-		(at 182.88 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "266a6e74-13a7-5977-afa6-5f48cfa92bf5")
-		(property "Reference" "#PWR1025"
-			(at 182.88 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 104.14 0)
-			(effects
-				(font
-					(size 1.04 1.04)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d49514a-67f7-58f0-8c61-88e0d0268821")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
-					(reference "#PWR1025")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "DRC_Power:L")
 		(at 111.76 146.05 90)
 		(unit 1)
@@ -8055,119 +7968,6 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 50.8 95.25 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "32592d2a-5205-524f-b8f1-ebbd147e86d0")
-		(property "Reference" "R5"
-			(at 48.26 94.107 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k 1%"
-			(at 48.26 96.0755 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Assembly" "PCBA"
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rating" "0.1W 75V"
-			(at 50.8 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "81dfd648-997f-5460-9734-93a53c028bcf")
-		)
-		(pin "2"
-			(uuid "8a2a870e-b64f-5a59-8600-1d6091650bf6")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DRC_Power:R_Small")
 		(at 38.1 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8659,6 +8459,69 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 271.78 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3a7ce111-39b1-4de8-9c86-670358fef35f")
+		(property "Reference" "#PWR01017"
+			(at 271.78 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 271.78 153.67 0)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67aa9b57-c445-437d-8564-25d8e45ad4c6")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
+					(reference "#PWR01017")
 					(unit 1)
 				)
 			)
@@ -9467,6 +9330,119 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:R_Small")
+		(at 271.78 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "535363aa-3243-4dd1-8e86-2193ff1fbeb2")
+		(property "Reference" "R7"
+			(at 269.24 143.637 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7k 1%"
+			(at 269.24 145.6055 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly" "PCBA"
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "0.1W 75V"
+			(at 271.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "43365307-ca4d-43bc-b3a6-57a4c312496b")
+		)
+		(pin "2"
+			(uuid "295efe8a-7deb-41e2-a3e9-79e0a339ed8b")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -11366,69 +11342,6 @@
 		)
 	)
 	(symbol
-		(lib_id "DRC_Power:GND")
-		(at 50.8 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "8f357a78-7f1d-54a2-b748-0181b644d8ce")
-		(property "Reference" "#PWR1010"
-			(at 50.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 104.14 0)
-			(effects
-				(font
-					(size 1.04 1.04)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4e2f0d44-0ce8-5814-a64c-c0325ecd15ff")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
-					(reference "#PWR1010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "DRC_Power:C_Small")
 		(at 21.59 151.13 0)
 		(unit 1)
@@ -13266,119 +13179,6 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "C28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DRC_Power:R_Small")
-		(at 182.88 95.25 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d59aefb4-f4d3-5d17-ae2d-de1934112317")
-		(property "Reference" "R15"
-			(at 180.34 94.107 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k 1%"
-			(at 180.34 96.0755 0)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RC0603FR-0710KL"
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Assembly" "PCBA"
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rating" "0.1W 75V"
-			(at 182.88 95.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b3bc6708-c6db-5d9d-9f66-263fcb5dd358")
-		)
-		(pin "2"
-			(uuid "108a23bc-aa13-5fa9-aef4-e0cb6eef67a5")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
-					(reference "R15")
 					(unit 1)
 				)
 			)
