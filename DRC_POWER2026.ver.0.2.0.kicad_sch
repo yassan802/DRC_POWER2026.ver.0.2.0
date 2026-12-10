@@ -12,6 +12,143 @@
 		(comment 1 "Main power board / Spec Rev 1.2")
 	)
 	(lib_symbols
+		(symbol "DRC_Power:AMS1117-3.3_Regulator_SOT223"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CH213K"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "74th:Package_SOT-223-3"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 2.54 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "1A Low Dropout regulator, positive, adjustable output, SOT-223"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo adjustable positive obsolete"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?223*TabPin2*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AMS1117-3.3_Regulator_SOT223_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AMS1117-3.3_Regulator_SOT223_1_1"
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "DRC_Power:C_Polarized"
 			(pin_numbers
 				(hide yes)
@@ -1551,179 +1688,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "DRC_Power:LM66100DCKR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 16.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LM66100DCKR"
-				(at 0 13.16 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm66100.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "LM66100DCKR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "LM66100DCKR_1_1"
-				(rectangle
-					(start -10.16 6.35)
-					(end 10.16 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_in line
-					(at -12.7 2.54 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 8.89 270)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -8.89 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 12.7 -1.27 180)
-					(length 2.54)
-					(name "~{CE}"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -5.08 180)
-					(length 2.54)
-					(name "ST"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "DRC_Power:LMR51610XDBVR"
 			(pin_names
 				(offset 1.016)
@@ -1890,298 +1854,6 @@
 						(effects
 							(font
 								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "DRC_Power:LTV-217-B-G"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LTV-217-B-G"
-				(at 0 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "DRC_Power:SOP-4_4.4x2.6mm_P1.27mm_HandSolder"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://datasheet.lcsc.com/lcsc/Lite-On-LTV-217-B-G_C115450.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Lite-On phototransistor optocoupler, CTR 130-260% at IF=5mA and VCE=5V, SOP-4"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC" "C115450"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "LTV-217-B-G_0_1"
-				(rectangle
-					(start -5.08 3.81)
-					(end 5.08 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 0.762)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.302 0.762) (xy -1.778 0.762) (xy -2.54 -0.762) (xy -3.302 0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.302 -0.762) (xy -1.778 -0.762)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -0.762) (xy -2.54 -2.54) (xy -5.08 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 0.508) (xy 1.27 0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 -0.508) (xy 1.27 -0.508)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.762) (xy 1.27 0.508) (xy 0.762 0.254)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -0.254) (xy 1.27 -0.508) (xy 0.762 -0.762)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.524) (xy 2.54 -1.524)
-					)
-					(stroke
-						(width 0.381)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0.635) (xy 4.445 2.54) (xy 5.08 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -0.635) (xy 4.445 -2.54) (xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.115 -1.748) (xy 4.081 -2.176) (xy 3.653 -1.21) (xy 3.115 -1.748)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "LTV-217-B-G_1_1"
-				(pin passive line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "Anode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "Cathode"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "Collector"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 2.54)
-					(name "Emitter"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
 							)
 						)
 					)
@@ -2818,6 +2490,309 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Isolator:TLP293"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -5.08 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TLP293"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-4_4.55x2.6mm_P1.27mm"
+				(at -5.08 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://toshiba.semicon-storage.com/info/TLP293_datasheet_en_20191129.pdf?did=14419&prodName=TLP293"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Description" "DC Optocoupler, Vce 80V, CTR 50-100%, SOP4"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "NPN DC Optocoupler"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*4.55x2.6mm*P1.27mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TLP293_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -2.54 2.54) (xy -2.54 -1.27) (xy -2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -0.635) (xy -1.905 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635) (xy -2.54 -2.54) (xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635) (xy -3.175 0.635) (xy -1.905 0.635) (xy -2.54 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0.508) (xy 0.762 0.508) (xy 0.381 0.381) (xy 0.381 0.635) (xy 0.762 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -0.508) (xy 0.762 -0.508) (xy 0.381 -0.635) (xy 0.381 -0.381) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.905) (xy 2.54 -1.905) (xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.635) (xy 4.445 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.048 -1.651) (xy 3.556 -1.143) (xy 4.064 -2.159) (xy 3.048 -1.651) (xy 3.048 -1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -2.54) (xy 2.54 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TLP293_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+12V"
 			(power)
 			(pin_numbers
@@ -3372,16 +3347,16 @@
 		(uuid "3abfeea2-0336-5a7f-bd86-20394d1e7405")
 	)
 	(junction
+		(at 187.96 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49dfa4fa-4ec8-4b6f-9c1a-aa85ba73bd56")
+	)
+	(junction
 		(at 71.12 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "49dff622-d7c3-527d-9c08-b4d610b016f4")
-	)
-	(junction
-		(at 187.96 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6393425c-c5c0-5743-b7ef-6cbe0e715ec5")
 	)
 	(junction
 		(at 222.25 36.83)
@@ -3480,12 +3455,6 @@
 		(uuid "becd4740-54b4-53fb-8441-b152acedf48c")
 	)
 	(junction
-		(at 191.77 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c157ab6f-a0a4-57f5-b0ee-5f67999b5ab0")
-	)
-	(junction
 		(at 54.61 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3520,6 +3489,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ecc39436-02f0-55c0-bfc6-9b98d2cbee63")
+	)
+	(junction
+		(at 201.93 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f056928b-c1d5-4ec7-9009-c534eb2f5a7e")
 	)
 	(junction
 		(at 271.78 142.24)
@@ -3601,23 +3576,13 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 156.21) (xy 191.77 157.48)
+			(xy 187.96 156.21) (xy 187.96 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "09bf7d03-db50-5f10-8c18-954778926ed1")
-	)
-	(wire
-		(pts
-			(xy 187.96 146.05) (xy 187.96 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d30e066-4f6f-5331-827c-91ee45fe45e1")
 	)
 	(wire
 		(pts
@@ -3911,16 +3876,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 146.05) (xy 191.77 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38a37c04-3cc3-5351-959b-f8b4650640f2")
-	)
-	(wire
-		(pts
 			(xy 129.54 73.66) (xy 129.54 76.2)
 		)
 		(stroke
@@ -3971,7 +3926,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 146.05) (xy 191.77 151.13)
+			(xy 187.96 146.05) (xy 187.96 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3988,16 +3943,6 @@
 			(type default)
 		)
 		(uuid "41a5f1bf-94dd-5eb8-9c8e-26da0fb8f626")
-	)
-	(wire
-		(pts
-			(xy 184.15 149.86) (xy 187.96 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41b33303-308e-5e1e-9ef9-54c0917e0f09")
 	)
 	(wire
 		(pts
@@ -4111,7 +4056,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 146.05) (xy 205.74 151.13)
+			(xy 201.93 146.05) (xy 201.93 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4151,7 +4096,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 146.05) (xy 205.74 146.05)
+			(xy 187.96 146.05) (xy 201.93 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4268,16 +4213,6 @@
 			(type default)
 		)
 		(uuid "7050a5a0-8031-5379-85df-07e7841573ec")
-	)
-	(wire
-		(pts
-			(xy 184.15 146.05) (xy 187.96 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73e13285-9767-5d42-a9a1-1a0738800e73")
 	)
 	(wire
 		(pts
@@ -4481,7 +4416,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 146.05) (xy 158.75 146.05)
+			(xy 153.67 146.05) (xy 163.83 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4611,7 +4546,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 156.21) (xy 205.74 157.48)
+			(xy 201.93 156.21) (xy 201.93 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4851,16 +4786,6 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 153.67) (xy 184.15 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bebba46c-81f8-506c-aed6-b9de596fe6b0")
-	)
-	(wire
-		(pts
 			(xy 205.74 60.96) (xy 205.74 64.77)
 		)
 		(stroke
@@ -4921,7 +4846,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 157.48) (xy 171.45 160.02)
+			(xy 171.45 153.67) (xy 171.45 160.02)
 		)
 		(stroke
 			(width 0)
@@ -5408,6 +5333,16 @@
 			(type default)
 		)
 		(uuid "f71418f4-4330-5091-a95b-6d60def408b6")
+	)
+	(wire
+		(pts
+			(xy 179.07 146.05) (xy 187.96 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f945ddf2-08af-4827-8a1e-cadfdcf51f1f")
 	)
 	(wire
 		(pts
@@ -6318,7 +6253,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 205.74 157.48 0)
+		(at 201.93 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -6326,7 +6261,7 @@
 		(dnp no)
 		(uuid "0d9cca07-5d28-5568-b800-f2f327ed8a7a")
 		(property "Reference" "#PWR1038"
-			(at 205.74 157.48 0)
+			(at 201.93 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6335,7 +6270,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 161.29 0)
+			(at 201.93 161.29 0)
 			(effects
 				(font
 					(size 1.04 1.04)
@@ -6344,7 +6279,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 157.48 0)
+			(at 201.93 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6352,7 +6287,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 157.48 0)
+			(at 201.93 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6360,7 +6295,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 157.48 0)
+			(at 201.93 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6374,6 +6309,77 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "#PWR1038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:AMS1117-3.3_Regulator_SOT223")
+		(at 171.45 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0de9d232-500e-4fc7-9d9e-da07de4627fe")
+		(property "Reference" "U4"
+			(at 171.45 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CH213K"
+			(at 171.45 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
+			(at 171.45 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1A Low Dropout regulator, positive, adjustable output, SOT-223"
+			(at 171.45 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a9eab746-546f-4fff-8a79-4cd1e024ac7f")
+		)
+		(pin "2"
+			(uuid "e0caa555-c263-4ecb-b667-6fcfeb3b823d")
+		)
+		(pin "3"
+			(uuid "13d331a7-05db-4ffb-b2e8-18d5c3991e22")
+		)
+		(instances
+			(project ""
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -6950,89 +6956,6 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DRC_Power:LTV-217-B-G")
-		(at 260.35 130.81 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "21f2e873-e352-43db-a235-068d42cb1e18")
-		(property "Reference" "U5"
-			(at 260.35 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LTV-217-B-G"
-			(at 260.35 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "DRC_Power:SOP-4_4.4x2.6mm_P1.27mm_HandSolder"
-			(at 260.35 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/Lite-On-LTV-217-B-G_C115450.pdf"
-			(at 260.35 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Lite-On phototransistor optocoupler, CTR 130-260% at IF=5mA and VCE=5V, SOP-4"
-			(at 260.35 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C115450"
-			(at 260.35 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "08d9b430-f7fb-4531-a6f3-a7210be596c3")
-		)
-		(pin "4"
-			(uuid "5c86b22c-17c8-417f-838f-92a4e4a8cb3a")
-		)
-		(pin "2"
-			(uuid "5365bfb5-2257-4728-8a7e-65d580c1ddff")
-		)
-		(pin "3"
-			(uuid "a0e983e5-6a85-4db0-ab52-44a5357d12dc")
-		)
-		(instances
-			(project ""
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
-					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -7904,69 +7827,6 @@
 		)
 	)
 	(symbol
-		(lib_id "DRC_Power:GND")
-		(at 184.15 157.48 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "310fadaa-e0d9-5d09-b6b3-69c17fa84556")
-		(property "Reference" "#PWR1032"
-			(at 184.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 184.15 161.29 0)
-			(effects
-				(font
-					(size 1.04 1.04)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 184.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 184.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04398972-1c0e-5840-9538-7a27d28457bf")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
-					(reference "#PWR1032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "DRC_Power:R_Small")
 		(at 38.1 86.36 0)
 		(unit 1)
@@ -8185,7 +8045,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 191.77 157.48 0)
+		(at 187.96 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -8193,7 +8053,7 @@
 		(dnp no)
 		(uuid "35270811-3c0a-5295-bfb1-1f8a4fde7301")
 		(property "Reference" "#PWR1037"
-			(at 191.77 157.48 0)
+			(at 187.96 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8202,7 +8062,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 191.77 161.29 0)
+			(at 187.96 161.29 0)
 			(effects
 				(font
 					(size 1.04 1.04)
@@ -8211,7 +8071,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 191.77 157.48 0)
+			(at 187.96 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8219,7 +8079,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 157.48 0)
+			(at 187.96 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8227,7 +8087,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 157.48 0)
+			(at 187.96 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9925,6 +9785,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Isolator:TLP293")
+		(at 260.35 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "623c233d-a74b-4dd5-a3c2-c7b806d964a9")
+		(property "Reference" "U5"
+			(at 260.35 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLP293"
+			(at 260.35 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-4_4.55x2.6mm_P1.27mm"
+			(at 255.27 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://toshiba.semicon-storage.com/info/TLP293_datasheet_en_20191129.pdf?did=14419&prodName=TLP293"
+			(at 260.35 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "DC Optocoupler, Vce 80V, CTR 50-100%, SOP4"
+			(at 260.35 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "73e0f502-4091-4cbb-ab0b-ab9338eb4e58")
+		)
+		(pin "2"
+			(uuid "09cc1bf6-3ed1-49d1-8a54-2544253d22d9")
+		)
+		(pin "3"
+			(uuid "ace50001-8c21-4367-88de-e7281d3bf656")
+		)
+		(pin "1"
+			(uuid "a25a3e86-6ad6-4ec1-8888-83746e199217")
+		)
+		(instances
+			(project ""
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:Power_2")
 		(at 128.27 39.37 0)
 		(mirror x)
@@ -10281,7 +10218,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:C_Small")
-		(at 191.77 153.67 0)
+		(at 187.96 153.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10289,7 +10226,7 @@
 		(dnp no)
 		(uuid "7ac65001-e402-5bf1-99e0-b322fdcc7620")
 		(property "Reference" "C27"
-			(at 191.77 162.052 0)
+			(at 187.96 162.052 0)
 			(effects
 				(font
 					(size 0.97 0.97)
@@ -10297,7 +10234,7 @@
 			)
 		)
 		(property "Value" "4.7u / 10V"
-			(at 191.77 164.0205 0)
+			(at 187.96 164.0205 0)
 			(effects
 				(font
 					(size 0.97 0.97)
@@ -10305,7 +10242,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 191.77 153.67 0)
+			(at 187.96 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10314,7 +10251,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/capacitor/mlcc"
-			(at 191.77 153.67 0)
+			(at 187.96 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10323,7 +10260,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 153.67 0)
+			(at 187.96 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10331,7 +10268,7 @@
 			)
 		)
 		(property "MPN" "GRM188R61A475KE15D"
-			(at 191.77 153.67 0)
+			(at 187.96 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10340,7 +10277,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 191.77 153.67 0)
+			(at 187.96 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10349,7 +10286,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 191.77 153.67 0)
+			(at 187.96 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10358,7 +10295,7 @@
 			)
 		)
 		(property "Rating" "10V X5R 10%"
-			(at 191.77 153.67 0)
+			(at 187.96 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12334,7 +12271,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 205.74 146.05 0)
+		(at 201.93 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -12342,7 +12279,7 @@
 		(dnp no)
 		(uuid "b2c7664a-d0b8-53a8-ae35-5409dd958d2f")
 		(property "Reference" "#PWR1033"
-			(at 205.74 146.05 0)
+			(at 201.93 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12351,7 +12288,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 205.74 140.97 0)
+			(at 201.93 140.97 0)
 			(effects
 				(font
 					(size 1.04 1.04)
@@ -12359,7 +12296,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 146.05 0)
+			(at 201.93 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12367,7 +12304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 146.05 0)
+			(at 201.93 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12375,7 +12312,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 146.05 0)
+			(at 201.93 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13084,7 +13021,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:C_Small")
-		(at 205.74 153.67 0)
+		(at 201.93 153.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13092,7 +13029,7 @@
 		(dnp no)
 		(uuid "d38ccec4-550e-5462-97aa-8713e802531d")
 		(property "Reference" "C28"
-			(at 205.74 162.052 0)
+			(at 201.93 162.052 0)
 			(effects
 				(font
 					(size 0.97 0.97)
@@ -13100,7 +13037,7 @@
 			)
 		)
 		(property "Value" "47u / 10V"
-			(at 205.74 164.0205 0)
+			(at 201.93 164.0205 0)
 			(effects
 				(font
 					(size 0.97 0.97)
@@ -13108,7 +13045,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
-			(at 205.74 153.67 0)
+			(at 201.93 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13117,7 +13054,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/capacitor/mlcc"
-			(at 205.74 153.67 0)
+			(at 201.93 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13126,7 +13063,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 153.67 0)
+			(at 201.93 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13134,7 +13071,7 @@
 			)
 		)
 		(property "MPN" "GRM32ER61A476KE20L"
-			(at 205.74 153.67 0)
+			(at 201.93 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13143,7 +13080,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 205.74 153.67 0)
+			(at 201.93 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13152,7 +13089,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 205.74 153.67 0)
+			(at 201.93 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13161,7 +13098,7 @@
 			)
 		)
 		(property "Rating" "10V X5R 10%"
-			(at 205.74 153.67 0)
+			(at 201.93 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14350,111 +14287,6 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DRC_Power:LM66100DCKR")
-		(at 171.45 148.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fbebf839-ac81-54a9-88ec-f221b8e8b19d")
-		(property "Reference" "U4"
-			(at 171.45 133.985 0)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-			)
-		)
-		(property "Value" "LM66100DCKR"
-			(at 171.45 135.9535 0)
-			(effects
-				(font
-					(size 1.09 1.09)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
-			(at 171.45 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm66100.pdf"
-			(at 171.45 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 171.45 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LM66100DCKR"
-			(at 171.45 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 171.45 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Assembly" "PCBA"
-			(at 171.45 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "130d2d8c-f686-5271-9bb9-2f42bc690f5b")
-		)
-		(pin "6"
-			(uuid "5320264f-6ab2-52c1-b41e-b4c461615714")
-		)
-		(pin "3"
-			(uuid "1f60ccd4-ad39-5019-82c5-d8beb9b8a299")
-		)
-		(pin "5"
-			(uuid "67189d12-980d-5906-9306-6b32c3439182")
-		)
-		(pin "2"
-			(uuid "29ba7f05-ac32-56c8-a13d-c78bb5944cb5")
-		)
-		(pin "4"
-			(uuid "b48b48b4-9dbe-5c9b-bcaa-58e47106b3c7")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
-					(reference "U4")
 					(unit 1)
 				)
 			)
