@@ -1688,6 +1688,199 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "DRC_Power:LMR51420XDDCR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -7.62 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LMR51420XDDCR"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6_Handsoldering"
+				(at 1.27 -8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51420.pdf"
+				(at -7.62 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "2 A, 4.5 to 36 V synchronous buck converter, 500 kHz PFM, SOT-23-THIN-6 (DDC)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "synchronous buck 2A 36V 500kHz PFM"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LMR51420XDDCR_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LMR51420XDDCR_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "CB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "DRC_Power:PWR_FLAG"
 			(power)
 			(pin_numbers
@@ -2650,199 +2843,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:TPS54202DDC"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -7.62 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TPS54202DDC"
-				(at 0 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-				(at 1.27 -8.89 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
-				(at -7.62 8.89 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "switching buck converter power-supply voltage regulator emi spread spectrum"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TPS54202DDC_0_1"
-				(rectangle
-					(start -7.62 5.08)
-					(end 7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TPS54202DDC_1_1"
-				(pin power_in line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "BOOT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+12V"
 			(power)
 			(pin_numbers
@@ -3219,7 +3219,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "帰還はLMR51420XDDCRの手前"
+	(text "帰還点はCH213Kの入力側"
 		(exclude_from_sim no)
 		(at 147.32 175.26 0)
 		(effects
@@ -3499,7 +3499,7 @@
 		(uuid "c4ecc058-1750-5f79-8d31-85234140ecc7")
 	)
 	(junction
-		(at 121.92 146.05)
+		(at 119.38 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c5886f2c-ab40-40d8-bcb2-7932e36bca01")
@@ -3708,7 +3708,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 146.05) (xy 121.92 146.05)
+			(xy 114.3 146.05) (xy 119.38 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3918,7 +3918,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 146.05) (xy 130.81 146.05)
+			(xy 119.38 146.05) (xy 130.81 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4028,7 +4028,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 146.05) (xy 121.92 151.13)
+			(xy 119.38 146.05) (xy 119.38 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4108,7 +4108,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 156.21) (xy 121.92 157.48)
+			(xy 119.38 156.21) (xy 119.38 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5926,26 +5926,6 @@
 			)
 		)
 	)
-	(global_label "+12V"
-		(shape input)
-		(at 223.52 119.38 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "dd4a9cdf-3324-5682-8985-9c55c4dcff2b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 223.52 119.38 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "nPGD_3S"
 		(shape output)
 		(at 115.57 85.09 0)
@@ -6493,7 +6473,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.fenghua.com/"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12L"
 			(at 34.29 151.13 0)
 			(effects
 				(font
@@ -6510,7 +6490,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206B475K500NT"
+		(property "MPN" "GRM31CR71H475KA12L"
 			(at 34.29 151.13 0)
 			(effects
 				(font
@@ -6519,7 +6499,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "Manufacturer" "Murata"
 			(at 34.29 151.13 0)
 			(effects
 				(font
@@ -6538,15 +6518,6 @@
 			)
 		)
 		(property "Rating" "50V X7R 10%"
-			(at 34.29 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29823"
 			(at 34.29 151.13 0)
 			(effects
 				(font
@@ -7441,7 +7412,7 @@
 				)
 			)
 		)
-		(property "Value" "10u /SRN6045TA-100M"
+		(property "Value" "10u / SRN6045TA-100M"
 			(at 115.57 140.9065 90)
 			(effects
 				(font
@@ -7458,7 +7429,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://xonstorage.z8.web.core.windows.net/pdf/shou_cya065033uh_apr22_xonlink.pdf"
+		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/SRN6045TA.pdf"
 			(at 111.76 146.05 90)
 			(effects
 				(font
@@ -7475,7 +7446,7 @@
 				)
 			)
 		)
-		(property "MPN" "CYA0650-33UH"
+		(property "MPN" "SRN6045TA-100M"
 			(at 111.76 146.05 90)
 			(effects
 				(font
@@ -7484,7 +7455,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "SHOUHAN"
+		(property "Manufacturer" "Bourns"
 			(at 111.76 146.05 90)
 			(effects
 				(font
@@ -7502,16 +7473,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "2.3A; Isat3A; DCR0.20ohm max; 6.6x7.2x5mm"
-			(at 111.76 146.05 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C5189937"
+		(property "Rating" "3.2A RMS / Isat 4.6A typ. / DCR 52mΩ max"
 			(at 111.76 146.05 90)
 			(effects
 				(font
@@ -8834,7 +8796,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0722K1L"
+		(property "MPN" "RC0603FR-0713K7L"
 			(at 107.95 176.53 90)
 			(effects
 				(font
@@ -9056,6 +9018,68 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "#PWR1030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 223.52 119.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "4bc320a7-2a5b-487f-9e53-7c567ce53411")
+		(property "Reference" "#PWR01032"
+			(at 223.52 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 223.52 115.57 0)
+			(effects
+				(font
+					(size 1.04 1.04)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 223.52 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83b2210c-e0d8-4123-811e-794e68663974")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
+					(reference "#PWR01032")
 					(unit 1)
 				)
 			)
@@ -9469,7 +9493,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:C_Small")
-		(at 121.92 153.67 0)
+		(at 119.38 153.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9477,7 +9501,7 @@
 		(dnp no)
 		(uuid "5679d1a2-3c19-41db-8d3d-0062fa8390b4")
 		(property "Reference" "C30"
-			(at 121.92 161.925 0)
+			(at 119.38 161.925 0)
 			(effects
 				(font
 					(size 0.97 0.97)
@@ -9485,15 +9509,15 @@
 			)
 		)
 		(property "Value" "22u / 25V"
-			(at 121.92 163.8935 0)
+			(at 119.38 163.8935 0)
 			(effects
 				(font
 					(size 0.97 0.97)
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 121.92 153.67 0)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
+			(at 119.38 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9501,8 +9525,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31A226KAHNNNE.do"
-			(at 121.92 153.67 0)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15L"
+			(at 119.38 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9511,15 +9535,15 @@
 			)
 		)
 		(property "Description" ""
-			(at 121.92 153.67 0)
+			(at 119.38 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "CL31A226KAHNNNE"
-			(at 121.92 153.67 0)
+		(property "MPN" "GRM32ER71E226KE15L"
+			(at 119.38 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9527,8 +9551,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Samsung"
-			(at 121.92 153.67 0)
+		(property "Manufacturer" "Murata"
+			(at 119.38 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9537,7 +9561,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 121.92 153.67 0)
+			(at 119.38 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9545,17 +9569,8 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "25V X5R 10%"
-			(at 121.92 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C12891"
-			(at 121.92 153.67 0)
+		(property "Rating" "25V X7R 10%"
+			(at 119.38 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9779,7 +9794,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 130.81 153.67 0)
 			(effects
 				(font
@@ -9788,7 +9803,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31A226KAHNNNE.do"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71E226KE15L"
 			(at 130.81 153.67 0)
 			(effects
 				(font
@@ -9805,7 +9820,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A226KAHNNNE"
+		(property "MPN" "GRM32ER71E226KE15L"
 			(at 130.81 153.67 0)
 			(effects
 				(font
@@ -9814,7 +9829,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Murata"
 			(at 130.81 153.67 0)
 			(effects
 				(font
@@ -9832,16 +9847,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "25V X5R 10%"
-			(at 130.81 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C12891"
+		(property "Rating" "25V X7R 10%"
 			(at 130.81 153.67 0)
 			(effects
 				(font
@@ -10372,7 +10378,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 121.92 157.48 0)
+		(at 119.38 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -10380,7 +10386,7 @@
 		(dnp no)
 		(uuid "6c0a5a42-7611-44d0-8dfd-ade904d8afb3")
 		(property "Reference" "#PWR01041"
-			(at 121.92 157.48 0)
+			(at 119.38 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10389,7 +10395,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 161.29 0)
+			(at 119.38 161.29 0)
 			(effects
 				(font
 					(size 1.04 1.04)
@@ -10398,7 +10404,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 157.48 0)
+			(at 119.38 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10406,7 +10412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 157.48 0)
+			(at 119.38 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10414,7 +10420,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 121.92 157.48 0)
+			(at 119.38 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11384,7 +11390,7 @@
 		(dnp no)
 		(uuid "8b0760af-44fd-5d08-9c3e-0c2b20f48249")
 		(property "Reference" "R23"
-			(at 218.948 120.904 0)
+			(at 226.822 121.158 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11392,7 +11398,7 @@
 			)
 		)
 		(property "Value" "2.4k 1%"
-			(at 219.202 123.19 0)
+			(at 228.346 123.19 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11616,7 +11622,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.fenghua.com/"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12L"
 			(at 20.32 151.13 0)
 			(effects
 				(font
@@ -11633,7 +11639,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206B475K500NT"
+		(property "MPN" "GRM31CR71H475KA12L"
 			(at 20.32 151.13 0)
 			(effects
 				(font
@@ -11642,7 +11648,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "Manufacturer" "Murata"
 			(at 20.32 151.13 0)
 			(effects
 				(font
@@ -11661,15 +11667,6 @@
 			)
 		)
 		(property "Rating" "50V X7R 10%"
-			(at 20.32 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C29823"
 			(at 20.32 151.13 0)
 			(effects
 				(font
@@ -11807,7 +11804,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07118KL"
+		(property "MPN" "RC0603FR-07100KL"
 			(at 130.81 176.53 90)
 			(effects
 				(font
@@ -12071,7 +12068,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GCM188L81H104KA57D"
 			(at 48.26 151.13 0)
 			(effects
 				(font
@@ -12088,7 +12085,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "GCM188L81H104KA57D"
 			(at 48.26 151.13 0)
 			(effects
 				(font
@@ -12097,7 +12094,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Murata"
 			(at 48.26 151.13 0)
 			(effects
 				(font
@@ -12115,16 +12112,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X7R 10%"
-			(at 48.26 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14663"
+		(property "Rating" "50V X8L 10%"
 			(at 48.26 151.13 0)
 			(effects
 				(font
@@ -12348,7 +12336,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS54202DDC")
+		(lib_id "DRC_Power:LMR51420XDDCR")
 		(at 73.66 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -12383,7 +12371,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps54202.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51420.pdf"
 			(at 66.04 135.89 0)
 			(effects
 				(font
@@ -12392,7 +12380,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "2A, 4.5 to 28V Input, EMI Friendly integrated switch synchronous step-down regulator, pulse-skipping, SOT-23-6"
+		(property "Description" "2 A, 4.5 to 36 V synchronous buck converter, 500 kHz PFM, SOT-23-THIN-6 (DDC)"
+			(at 73.66 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "LMR51420XDDCR"
+			(at 73.66 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 73.66 144.78 0)
 			(effects
 				(font
@@ -13679,7 +13685,7 @@
 		(dnp no)
 		(uuid "e149b068-c30b-5dc6-83a6-5c327da6e688")
 		(property "Reference" "J7"
-			(at 217.17 114.935 0)
+			(at 216.916 130.8735 0)
 			(effects
 				(font
 					(size 0.96 0.96)
@@ -13688,7 +13694,7 @@
 			)
 		)
 		(property "Value" "EMG / B2P-VH(LF)(SN)"
-			(at 217.17 116.9035 0)
+			(at 216.916 132.842 0)
 			(effects
 				(font
 					(size 0.96 0.96)
