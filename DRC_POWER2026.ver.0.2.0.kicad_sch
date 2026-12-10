@@ -7449,7 +7449,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DRC_Power:CYA0650_33UH_6.6x7.2_CustomLand"
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRN6045TA"
 			(at 111.76 146.05 90)
 			(effects
 				(font
