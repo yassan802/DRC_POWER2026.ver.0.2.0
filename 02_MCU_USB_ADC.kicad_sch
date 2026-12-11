@@ -152,6 +152,300 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "DRC_Power:DG2002EDL-T1-GE3"
+			(pin_names
+				(offset 0.635)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 1.905 9.525 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DG2002EDL-T1-GE3"
+				(at 1.905 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/76624/dg2002e.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Vishay Siliconix SPDT analog switch with power-off protection, 1.8 V to 5.5 V, SC-70-6. IN low connects COM to NC. IN high connects COM to NO."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Vishay Siliconix"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "DG2002EDL-T1-GE3"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "analog switch SPDT 2:1 mux multiplexer DG2002E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT-363*SC-70-6*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DG2002EDL-T1-GE3_0_1"
+				(rectangle
+					(start -7.62 6.35)
+					(end 7.62 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.191 3.81) (xy -3.429 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.191 0) (xy -3.429 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 3.81)
+					(radius 0.254)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.175 0)
+					(radius 0.254)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.921 0) (xy 1.651 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.905 1.27)
+					(radius 0.254)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.159 1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DG2002EDL-T1-GE3_1_1"
+				(pin passive line
+					(at -10.16 3.81 0)
+					(length 2.54)
+					(name "NO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -3.81 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 8.89 270)
+					(length 2.54)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -8.89 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 1.27 180)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "DRC_Power:D_Schottky_Small"
 			(pin_numbers
 				(hide yes)
@@ -2876,233 +3170,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "DRC_Power:TMUX2821DSGR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at 0 21.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TMUX2821DSGR"
-				(at 0 18.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "DRC_Power:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_HandReflow"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmux2821.pdf"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "TMUX2821DSGR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TMUX2821DSGR_1_1"
-				(rectangle
-					(start -8.89 6.35)
-					(end 8.89 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -11.43 2.54 0)
-					(length 2.54)
-					(name "S1"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -11.43 -2.54 0)
-					(length 2.54)
-					(name "S2"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -3.81 8.89 270)
-					(length 2.54)
-					(name "SEL1"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -8.89 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 8.89 270)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 2.54 -8.89 90)
-					(length 2.54)
-					(name "EP/GND"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 3.81 8.89 270)
-					(length 2.54)
-					(name "SEL2"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 11.43 2.54 180)
-					(length 2.54)
-					(name "D1"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 11.43 -2.54 180)
-					(length 2.54)
-					(name "D2"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "DRC_Power:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -3963,7 +4030,7 @@
 	)
 	(text "25.2V → 約4.436V"
 		(exclude_from_sim no)
-		(at 247.65 86.233 0)
+		(at 247.65 82.55 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -4065,7 +4132,7 @@
 	)
 	(text "4点電圧検出 / ADC保護"
 		(exclude_from_sim no)
-		(at 158.75 85.09 0)
+		(at 159.004 81.788 0)
 		(effects
 			(font
 				(size 1.82 1.82)
@@ -4076,10 +4143,10 @@
 		(uuid "fd4058ec-922b-55c7-89fd-a66b2cff4753")
 	)
 	(junction
-		(at 186.69 148.59)
+		(at 228.6 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "067a6c43-f617-4223-a13f-1b79c0c264b9")
+		(uuid "08b41d4c-d280-41c7-bcf7-b896d875d6ba")
 	)
 	(junction
 		(at 90.17 130.81)
@@ -4094,49 +4161,55 @@
 		(uuid "10e75ce2-8805-5bbb-a9fa-9620f45f6182")
 	)
 	(junction
+		(at 179.07 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b527425-defc-448a-ab49-2fd4bfd89812")
+	)
+	(junction
 		(at 218.44 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d7979cd-ab2c-59d9-8ee1-69f4d4dddfe9")
 	)
 	(junction
-		(at 172.72 113.03)
+		(at 264.16 124.46)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2d7a8cfc-5b51-4bc6-a363-e45de8472295")
+		(uuid "22703f6b-bd2c-4a72-84c4-7817a84bea5d")
 	)
 	(junction
-		(at 185.42 113.03)
+		(at 166.37 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42059eb5-053f-543b-a536-ebb6372a32cd")
+		(uuid "28eee5a3-121a-41f2-b573-9f0fb6f872ec")
 	)
 	(junction
-		(at 172.72 148.59)
+		(at 166.37 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "45f7c753-dc2f-43a8-84b1-522b348f2b19")
+		(uuid "2da7e425-a248-4494-914e-e046dbec9353")
 	)
 	(junction
-		(at 172.72 158.75)
+		(at 156.21 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "47fe0b07-a695-4c45-9367-0d40221effb1")
+		(uuid "4f7870bd-6aaa-4ab5-b363-6098ad31585f")
 	)
 	(junction
-		(at 226.06 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "49dc2d18-dcca-43e8-9469-a3d1537c4dea")
-	)
-	(junction
-		(at 199.39 148.59)
+		(at 184.15 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "579ec4c5-e1db-5ba3-919f-6280de7984d0")
 	)
 	(junction
-		(at 199.39 113.03)
+		(at 166.37 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d0429ca-ba8a-4b4a-b38c-e8fdb21bc7dc")
+	)
+	(junction
+		(at 184.15 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64026456-56b9-57d7-b2cb-8b25d9b0edc2")
@@ -4166,13 +4239,31 @@
 		(uuid "80b7feb6-0c9f-5571-a19f-331baa6bf5e4")
 	)
 	(junction
-		(at 248.92 101.6)
+		(at 194.31 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "831679a1-debd-4c35-a7db-ea6dbda04910")
+		(uuid "85b23719-0a8f-4180-b778-6012c6e8f468")
 	)
 	(junction
-		(at 160.02 113.03)
+		(at 184.15 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "881d1790-d74e-4dec-bfa5-9e19ea35a3f2")
+	)
+	(junction
+		(at 194.31 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "893574e2-207c-4bd4-92b8-cbd924e4d895")
+	)
+	(junction
+		(at 184.15 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96eda8aa-6e32-4e59-83a7-6aa6eca978b6")
+	)
+	(junction
+		(at 156.21 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a8838f2-8ce4-50cd-ad1f-1076132b8df0")
@@ -4190,10 +4281,34 @@
 		(uuid "a36c5744-de64-575d-8506-92657e20b701")
 	)
 	(junction
+		(at 262.89 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4a33b6c-907f-4e8a-87d4-1affdde0718d")
+	)
+	(junction
+		(at 194.31 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9fc8898-544c-4b65-b4e7-7ac7d3b188a5")
+	)
+	(junction
+		(at 166.37 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae93bc95-71f2-424f-b341-cd063c627e55")
+	)
+	(junction
 		(at 215.9 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b5648a8a-6c1d-5e37-9a28-a8ff01b003b8")
+	)
+	(junction
+		(at 194.31 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6069188-4823-47c5-b83f-3e70b651a8e2")
 	)
 	(junction
 		(at 33.02 143.51)
@@ -4202,16 +4317,10 @@
 		(uuid "b94f5235-ec62-5958-9a0d-f52ceb0418fa")
 	)
 	(junction
-		(at 172.72 123.19)
+		(at 207.01 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "bf9f2c61-9ade-433e-9a57-b77318a490b4")
-	)
-	(junction
-		(at 248.92 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c5235e0e-4d8c-4a26-b90b-42bfdde11c7d")
+		(uuid "bda27171-2d0d-4e29-815b-213983da6e27")
 	)
 	(junction
 		(at 33.02 154.94)
@@ -4226,16 +4335,34 @@
 		(uuid "d2efc5d5-a78b-4746-a3d7-0fc85aef2c82")
 	)
 	(junction
-		(at 160.02 148.59)
+		(at 156.21 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d4b69109-4574-51b8-af07-a92cba35ce82")
 	)
 	(junction
-		(at 224.79 113.03)
+		(at 228.6 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e8482628-f43d-51cb-8ebc-33234d1b0892")
+		(uuid "db4009ec-e1bc-4697-849e-3521694cd3d0")
+	)
+	(junction
+		(at 156.21 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df9d5554-13f1-40ae-879e-5d52bc3a84d1")
+	)
+	(junction
+		(at 207.01 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6ae4a48-50a7-4559-8deb-718b700c0e0d")
+	)
+	(junction
+		(at 179.07 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fabc3e88-dc28-43b9-a2a9-f161869a0417")
 	)
 	(no_connect
 		(at 33.02 67.31)
@@ -4306,6 +4433,10 @@
 		(uuid "7c9ef4bf-f6eb-58fe-a2ab-2386c8d12db3")
 	)
 	(no_connect
+		(at 254 135.89)
+		(uuid "922bc278-8c93-457b-af5b-6a89635eafb4")
+	)
+	(no_connect
 		(at 83.82 69.85)
 		(uuid "96241b59-5dfa-5719-aa36-e2b3a2fd9172")
 	)
@@ -4346,6 +4477,10 @@
 		(uuid "c5fa56ee-145e-5e1a-9293-1547d3928536")
 	)
 	(no_connect
+		(at 252.73 102.87)
+		(uuid "cd91c158-520c-4a25-9c36-5045127cb76d")
+	)
+	(no_connect
 		(at 87.63 74.93)
 		(uuid "d1ff67f6-0d6f-5b55-aea8-a2547ca55771")
 	)
@@ -4370,6 +4505,10 @@
 		(uuid "e76b1f3c-47ce-50cb-8dca-7922b1262072")
 	)
 	(no_connect
+		(at 218.44 137.16)
+		(uuid "e94837dc-13dd-4af7-b47a-dd8f8adbbe8a")
+	)
+	(no_connect
 		(at 26.67 87.63)
 		(uuid "ec3261e5-2212-452e-b8a6-5497151d278c")
 	)
@@ -4390,6 +4529,16 @@
 			(type default)
 		)
 		(uuid "0011ae94-57a3-5284-a321-5aa7eaa3e574")
+	)
+	(wire
+		(pts
+			(xy 228.6 114.3) (xy 228.6 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "002419d3-8043-43c4-b67a-73344a129926")
 	)
 	(wire
 		(pts
@@ -4423,7 +4572,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 157.48) (xy 186.69 158.75)
+			(xy 179.07 157.48) (xy 179.07 158.75)
 		)
 		(stroke
 			(width 0)
@@ -4433,17 +4582,27 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 158.75) (xy 186.69 158.75)
+			(xy 194.31 148.59) (xy 207.01 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "07c9b614-e3ad-4300-9b3b-d45afd7ca64e")
+		(uuid "07d32857-60ad-47ba-a5f5-18c613224ae3")
 	)
 	(wire
 		(pts
-			(xy 160.02 113.03) (xy 160.02 116.84)
+			(xy 264.16 124.46) (xy 266.7 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "081ad47c-1f89-4cc9-ac98-0ad46f7f5119")
+	)
+	(wire
+		(pts
+			(xy 156.21 113.03) (xy 156.21 116.84)
 		)
 		(stroke
 			(width 0)
@@ -4453,7 +4612,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 101.6) (xy 199.39 104.14)
+			(xy 184.15 101.6) (xy 184.15 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4463,17 +4622,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 96.52) (xy 252.73 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c728336-ba32-5428-8a99-32f92e3b97d5")
-	)
-	(wire
-		(pts
-			(xy 199.39 148.59) (xy 199.39 152.4)
+			(xy 184.15 148.59) (xy 184.15 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4483,13 +4632,23 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 113.03) (xy 226.06 116.84)
+			(xy 207.01 113.03) (xy 207.01 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0ef4eb2c-1d2d-5217-a23b-0ecb0e811af3")
+	)
+	(wire
+		(pts
+			(xy 228.6 92.71) (xy 228.6 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10bddffd-e9ae-4855-a1cb-5a4ea501a3fb")
 	)
 	(wire
 		(pts
@@ -4513,13 +4672,23 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 123.19) (xy 172.72 123.19)
+			(xy 156.21 123.19) (xy 166.37 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "138ad74e-4b9c-578e-b831-e12789159a50")
+	)
+	(wire
+		(pts
+			(xy 217.17 107.95) (xy 218.44 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15b59921-7aec-40a9-9442-b4db494113e8")
 	)
 	(wire
 		(pts
@@ -4573,27 +4742,17 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 157.48) (xy 255.27 157.48)
+			(xy 270.51 91.44) (xy 270.51 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1a04204c-2186-567a-a79d-1cb265bc228b")
+		(uuid "1b04a3db-311a-4bdf-83ba-e56a686d9cc2")
 	)
 	(wire
 		(pts
-			(xy 264.16 144.78) (xy 265.43 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bd4e2c1-9a69-5763-9843-30f3256befec")
-	)
-	(wire
-		(pts
-			(xy 186.69 121.92) (xy 186.69 123.19)
+			(xy 179.07 121.92) (xy 179.07 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4603,7 +4762,17 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 101.6) (xy 160.02 104.14)
+			(xy 275.59 134.62) (xy 274.32 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c0f78b7-aaac-4f12-bd10-4d385eea934f")
+	)
+	(wire
+		(pts
+			(xy 156.21 101.6) (xy 156.21 104.14)
 		)
 		(stroke
 			(width 0)
@@ -4613,13 +4782,23 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 158.75) (xy 172.72 158.75)
+			(xy 156.21 158.75) (xy 166.37 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1c87b3a0-8541-5855-b764-7c1fb701c37b")
+	)
+	(wire
+		(pts
+			(xy 166.37 113.03) (xy 179.07 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d898a36-533b-446a-816a-421cc2a4c06b")
 	)
 	(wire
 		(pts
@@ -4633,7 +4812,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 110.49) (xy 224.79 113.03)
+			(xy 207.01 110.49) (xy 207.01 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4660,16 +4839,6 @@
 			(type default)
 		)
 		(uuid "213adae9-c120-5386-9317-4a16cd26d086")
-	)
-	(wire
-		(pts
-			(xy 248.92 135.89) (xy 256.54 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21454f8d-5739-4adf-853f-23ea47035661")
 	)
 	(wire
 		(pts
@@ -4703,7 +4872,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 120.65) (xy 172.72 123.19)
+			(xy 166.37 120.65) (xy 166.37 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4720,6 +4889,16 @@
 			(type default)
 		)
 		(uuid "2891c63b-1832-5348-9f70-0e52b3f334cf")
+	)
+	(wire
+		(pts
+			(xy 166.37 123.19) (xy 179.07 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29b5c0f0-49a4-4a59-9bc3-364cb9b29543")
 	)
 	(wire
 		(pts
@@ -4743,6 +4922,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 106.68) (xy 252.73 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c9749c8-3b6e-4146-8f72-9772c7d232bd")
+	)
+	(wire
+		(pts
 			(xy 20.32 173.99) (xy 20.32 176.53)
 		)
 		(stroke
@@ -4753,7 +4942,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 148.59) (xy 226.06 152.4)
+			(xy 207.01 148.59) (xy 207.01 152.4)
 		)
 		(stroke
 			(width 0)
@@ -4783,13 +4972,43 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 157.48) (xy 199.39 158.75)
+			(xy 240.03 102.87) (xy 238.76 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fec7709-31d2-4d05-8d17-a811ecd485ab")
+	)
+	(wire
+		(pts
+			(xy 184.15 157.48) (xy 184.15 158.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "30189d0b-638b-59e0-ac88-6dba293017b7")
+	)
+	(wire
+		(pts
+			(xy 264.16 124.46) (xy 264.16 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3097569c-408d-4199-92e6-c18af9b2f2dc")
+	)
+	(wire
+		(pts
+			(xy 194.31 113.03) (xy 207.01 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30e39f7b-8477-4cb6-a429-c0ef6ed28e6a")
 	)
 	(wire
 		(pts
@@ -4873,7 +5092,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 109.22) (xy 199.39 113.03)
+			(xy 184.15 109.22) (xy 184.15 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4903,7 +5122,27 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 121.92) (xy 160.02 123.19)
+			(xy 262.89 91.44) (xy 265.43 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b899728-4383-496c-a691-ad1543286b56")
+	)
+	(wire
+		(pts
+			(xy 262.89 113.03) (xy 262.89 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e0d1dcd-d495-459c-a761-39d647d67356")
+	)
+	(wire
+		(pts
+			(xy 156.21 121.92) (xy 156.21 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4923,23 +5162,13 @@
 	)
 	(polyline
 		(pts
-			(xy 158.75 88.9) (xy 280.67 88.9)
+			(xy 159.004 85.598) (xy 280.924 85.598)
 		)
 		(stroke
 			(width 0.1524)
 			(type dash)
 		)
 		(uuid "403c94b6-9dd6-57ff-9b5d-d210c76a8317")
-	)
-	(wire
-		(pts
-			(xy 255.27 156.21) (xy 255.27 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "408ad543-bda5-5f10-9b68-37fbca7863ba")
 	)
 	(wire
 		(pts
@@ -4950,16 +5179,6 @@
 			(type default)
 		)
 		(uuid "438abbd4-9190-5eed-aaeb-8511d9e88954")
-	)
-	(wire
-		(pts
-			(xy 250.19 156.21) (xy 250.19 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4659fedb-b41f-509d-8453-c17cd5afb0b4")
 	)
 	(wire
 		(pts
@@ -4983,13 +5202,13 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 149.86) (xy 241.3 149.86)
+			(xy 166.37 148.59) (xy 179.07 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "475b7628-106d-40e1-be46-b2e088bb61bf")
+		(uuid "469b86bb-b2cb-4dc4-9162-8e6d4f0efb76")
 	)
 	(wire
 		(pts
@@ -5000,16 +5219,6 @@
 			(type default)
 		)
 		(uuid "483eca77-1e4f-5330-8064-9630a4526629")
-	)
-	(wire
-		(pts
-			(xy 252.73 132.08) (xy 252.73 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49e83f25-060a-5774-8e4d-bc0f2589b592")
 	)
 	(wire
 		(pts
@@ -5053,33 +5262,13 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 135.89) (xy 248.92 138.43)
+			(xy 271.78 124.46) (xy 271.78 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "50f43036-b6c5-4ca8-b933-4bb70f511cda")
-	)
-	(wire
-		(pts
-			(xy 240.03 144.78) (xy 241.3 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "516cc1ec-760f-5736-8365-0bb13dff8b70")
-	)
-	(wire
-		(pts
-			(xy 261.62 132.08) (xy 261.62 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52f35c5d-30cf-53bb-8ca8-6c76a520e644")
+		(uuid "528015a4-40f0-4b0e-9422-b57be26a35e9")
 	)
 	(wire
 		(pts
@@ -5113,7 +5302,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 144.78) (xy 199.39 148.59)
+			(xy 184.15 144.78) (xy 184.15 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5133,7 +5322,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 148.59) (xy 186.69 152.4)
+			(xy 179.07 148.59) (xy 179.07 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5163,7 +5352,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 96.52) (xy 256.54 96.52)
+			(xy 228.6 92.71) (xy 231.14 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5213,7 +5402,17 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 148.59) (xy 172.72 148.59)
+			(xy 217.17 133.35) (xy 218.44 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63155ff3-db76-4db9-80b7-0b966c5f3718")
+	)
+	(wire
+		(pts
+			(xy 156.21 148.59) (xy 166.37 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5243,13 +5442,23 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 109.22) (xy 265.43 109.22)
+			(xy 228.6 125.73) (xy 231.14 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "68faddf0-fbac-4c6e-b318-c59e8b539751")
+		(uuid "686ca07a-a452-4438-9232-eabe87201ebf")
+	)
+	(wire
+		(pts
+			(xy 194.31 123.19) (xy 207.01 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c6b5da-a003-45ff-8f4f-14842a34917a")
 	)
 	(wire
 		(pts
@@ -5273,13 +5482,23 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 135.89) (xy 256.54 138.43)
+			(xy 194.31 120.65) (xy 194.31 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d2fc808-ab13-4fcf-a536-0132b076b336")
+		(uuid "6b9f1fa6-e8bc-4f41-98db-43f33e99d2ce")
+	)
+	(wire
+		(pts
+			(xy 228.6 146.05) (xy 228.6 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bf58ee3-1afe-4be2-8bc2-683ea7bd5e4f")
 	)
 	(wire
 		(pts
@@ -5303,7 +5522,7 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 96.52) (xy 261.62 97.79)
+			(xy 236.22 92.71) (xy 236.22 93.98)
 		)
 		(stroke
 			(width 0)
@@ -5313,7 +5532,17 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 146.05) (xy 186.69 148.59)
+			(xy 217.17 100.33) (xy 218.44 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f4d32bc-aea5-462c-befe-aef1e4a60d74")
+	)
+	(wire
+		(pts
+			(xy 179.07 146.05) (xy 179.07 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5373,7 +5602,17 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 110.49) (xy 185.42 113.03)
+			(xy 194.31 148.59) (xy 194.31 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "795311a4-8a89-425b-a1d2-615df226e52f")
+	)
+	(wire
+		(pts
+			(xy 179.07 110.49) (xy 179.07 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5383,7 +5622,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 137.16) (xy 160.02 139.7)
+			(xy 156.21 137.16) (xy 156.21 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5393,7 +5632,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 113.03) (xy 172.72 113.03)
+			(xy 156.21 113.03) (xy 166.37 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5410,26 +5649,6 @@
 			(type default)
 		)
 		(uuid "7b89f880-4e39-5ff1-b6d9-6a155b3e2893")
-	)
-	(wire
-		(pts
-			(xy 242.57 101.6) (xy 248.92 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b970b96-0a57-4a65-bd68-c156a6cd356f")
-	)
-	(wire
-		(pts
-			(xy 252.73 132.08) (xy 256.54 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f260926-a992-5e8d-b146-7efe02f0ca56")
 	)
 	(wire
 		(pts
@@ -5450,16 +5669,6 @@
 			(type default)
 		)
 		(uuid "7f7f6fa7-860c-5fa0-bdb3-3aabacb15899")
-	)
-	(wire
-		(pts
-			(xy 240.03 114.3) (xy 241.3 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8358b7d1-b7a8-48c0-b8b9-18e0bd252330")
 	)
 	(wire
 		(pts
@@ -5493,7 +5702,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 158.75) (xy 226.06 158.75)
+			(xy 184.15 158.75) (xy 194.31 158.75)
 		)
 		(stroke
 			(width 0)
@@ -5513,7 +5722,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 115.57) (xy 172.72 113.03)
+			(xy 166.37 115.57) (xy 166.37 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5553,16 +5762,6 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 123.19) (xy 186.69 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9054dd67-84fe-4106-b380-43bdfce9416e")
-	)
-	(wire
-		(pts
 			(xy 229.87 54.61) (xy 229.87 59.69)
 		)
 		(stroke
@@ -5570,6 +5769,16 @@
 			(type default)
 		)
 		(uuid "906bd928-7d3c-579f-aff1-aa201c900cd4")
+	)
+	(wire
+		(pts
+			(xy 252.73 139.7) (xy 254 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90886d86-46ad-467c-baa8-519b28571a7c")
 	)
 	(wire
 		(pts
@@ -5603,16 +5812,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 113.03) (xy 226.06 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9372eca5-515e-58a5-865b-e8dd620f8719")
-	)
-	(wire
-		(pts
 			(xy 17.78 154.94) (xy 33.02 154.94)
 		)
 		(stroke
@@ -5620,16 +5819,6 @@
 			(type default)
 		)
 		(uuid "9510e6c2-14dd-5512-8f73-1e90536015c9")
-	)
-	(wire
-		(pts
-			(xy 185.42 113.03) (xy 186.69 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "957277c7-2df1-522d-937a-f66b4095f7be")
 	)
 	(wire
 		(pts
@@ -5653,6 +5842,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 158.75) (xy 179.07 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b483feb-88db-4048-a97b-f6124de20a99")
+	)
+	(wire
+		(pts
 			(xy 26.67 80.01) (xy 33.02 80.01)
 		)
 		(stroke
@@ -5673,7 +5872,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 157.48) (xy 160.02 158.75)
+			(xy 156.21 157.48) (xy 156.21 158.75)
 		)
 		(stroke
 			(width 0)
@@ -5703,7 +5902,17 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 109.22) (xy 160.02 113.03)
+			(xy 252.73 132.08) (xy 254 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a00c1bcf-f84e-4716-864b-72f3a39ecb1a")
+	)
+	(wire
+		(pts
+			(xy 156.21 109.22) (xy 156.21 113.03)
 		)
 		(stroke
 			(width 0)
@@ -5713,13 +5922,13 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 101.6) (xy 256.54 102.87)
+			(xy 228.6 125.73) (xy 228.6 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a21c6dbd-dece-44b2-97a5-e235d3b657f0")
+		(uuid "a1e6e0bf-fe69-4245-a403-1e6c0c22857d")
 	)
 	(wire
 		(pts
@@ -5730,16 +5939,6 @@
 			(type default)
 		)
 		(uuid "a554e775-8bdf-58d2-ae4e-d140cea4e7ca")
-	)
-	(wire
-		(pts
-			(xy 264.16 149.86) (xy 265.43 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8aa04de-32f1-4e0a-9fd6-17e404ef5f91")
 	)
 	(wire
 		(pts
@@ -5793,13 +5992,13 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 120.65) (xy 255.27 121.92)
+			(xy 264.16 146.05) (xy 264.16 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "af6b3250-d0ab-5b10-9f6a-e772d2adcfb0")
+		(uuid "aecf2c13-a29d-4b9a-9f3d-803e8acd5b07")
 	)
 	(wire
 		(pts
@@ -5823,7 +6022,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 121.92) (xy 199.39 123.19)
+			(xy 184.15 121.92) (xy 184.15 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5833,7 +6032,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 113.03) (xy 199.39 116.84)
+			(xy 184.15 113.03) (xy 184.15 116.84)
 		)
 		(stroke
 			(width 0)
@@ -5913,7 +6112,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 137.16) (xy 199.39 139.7)
+			(xy 184.15 137.16) (xy 184.15 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5953,17 +6152,17 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 101.6) (xy 256.54 101.6)
+			(xy 236.22 125.73) (xy 236.22 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c393b405-6643-40b1-b297-aaf74af300d2")
+		(uuid "c2f80218-85c6-4736-9cca-835a650687fe")
 	)
 	(wire
 		(pts
-			(xy 172.72 148.59) (xy 172.72 151.13)
+			(xy 166.37 148.59) (xy 166.37 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5973,27 +6172,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 148.59) (xy 186.69 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c855cb65-ba3a-4090-b395-db54fa919265")
-	)
-	(wire
-		(pts
-			(xy 250.19 120.65) (xy 250.19 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c85b2391-7381-5108-bdac-433a7c7728ad")
-	)
-	(wire
-		(pts
-			(xy 199.39 123.19) (xy 226.06 123.19)
+			(xy 184.15 123.19) (xy 194.31 123.19)
 		)
 		(stroke
 			(width 0)
@@ -6023,7 +6202,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 146.05) (xy 226.06 148.59)
+			(xy 207.01 146.05) (xy 207.01 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6053,6 +6232,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 156.21) (xy 194.31 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3be1b08-dfc0-425a-a463-9d53948c7d69")
+	)
+	(wire
+		(pts
 			(xy 83.82 118.11) (xy 86.36 118.11)
 		)
 		(stroke
@@ -6063,16 +6252,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 121.92) (xy 255.27 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5baf99b-258b-5cdc-b23a-95a5251fc094")
-	)
-	(wire
-		(pts
 			(xy 43.18 185.42) (xy 43.18 186.69)
 		)
 		(stroke
@@ -6080,6 +6259,16 @@
 			(type default)
 		)
 		(uuid "d8580565-50ad-51ef-8beb-8e2dd7cb5d59")
+	)
+	(wire
+		(pts
+			(xy 194.31 158.75) (xy 207.01 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e54f3e-1f9f-409e-9b85-973c95c436f8")
 	)
 	(wire
 		(pts
@@ -6103,7 +6292,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 144.78) (xy 160.02 148.59)
+			(xy 156.21 144.78) (xy 156.21 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6153,7 +6342,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 121.92) (xy 226.06 123.19)
+			(xy 207.01 121.92) (xy 207.01 123.19)
 		)
 		(stroke
 			(width 0)
@@ -6163,17 +6352,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 101.6) (xy 248.92 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e52b02ea-aecb-4599-bf84-b26bfff510ca")
-	)
-	(wire
-		(pts
-			(xy 199.39 113.03) (xy 224.79 113.03)
+			(xy 184.15 113.03) (xy 194.31 113.03)
 		)
 		(stroke
 			(width 0)
@@ -6183,7 +6362,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 156.21) (xy 172.72 158.75)
+			(xy 166.37 156.21) (xy 166.37 158.75)
 		)
 		(stroke
 			(width 0)
@@ -6213,7 +6392,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 113.03) (xy 186.69 116.84)
+			(xy 179.07 113.03) (xy 179.07 116.84)
 		)
 		(stroke
 			(width 0)
@@ -6233,7 +6412,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 148.59) (xy 226.06 148.59)
+			(xy 184.15 148.59) (xy 194.31 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6253,13 +6432,13 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 135.89) (xy 248.92 135.89)
+			(xy 217.17 140.97) (xy 218.44 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eaa34d02-9a6b-42c5-84b4-46bf36979cc1")
+		(uuid "ead8c57e-dee1-4a4b-b159-62b9fa3e5e64")
 	)
 	(wire
 		(pts
@@ -6283,23 +6462,33 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 114.3) (xy 265.43 114.3)
+			(xy 274.32 101.6) (xy 273.05 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f036a8a9-f1e8-40e4-a3a6-823a6c938768")
+		(uuid "ee8a170e-68be-47c3-a495-82e1fdb0977e")
 	)
 	(wire
 		(pts
-			(xy 172.72 113.03) (xy 185.42 113.03)
+			(xy 194.31 113.03) (xy 194.31 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f14bff7b-32ba-414f-8da9-0b5b95c93725")
+		(uuid "f04d38d8-f391-4dbb-b151-0cff4aea152d")
+	)
+	(wire
+		(pts
+			(xy 251.46 99.06) (xy 252.73 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0c6da28-69f9-438a-9b4b-b44849934e0b")
 	)
 	(wire
 		(pts
@@ -6323,7 +6512,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 148.59) (xy 160.02 152.4)
+			(xy 156.21 148.59) (xy 156.21 152.4)
 		)
 		(stroke
 			(width 0)
@@ -6353,7 +6542,17 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 157.48) (xy 226.06 158.75)
+			(xy 240.03 135.89) (xy 238.76 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f76fee1e-8433-4b1d-8379-1744158db70f")
+	)
+	(wire
+		(pts
+			(xy 207.01 157.48) (xy 207.01 158.75)
 		)
 		(stroke
 			(width 0)
@@ -6383,6 +6582,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 91.44) (xy 262.89 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9c17683-a8e9-4bff-b357-830dff290a48")
+	)
+	(wire
+		(pts
 			(xy 33.02 154.94) (xy 48.26 154.94)
 		)
 		(stroke
@@ -6400,16 +6609,6 @@
 			(type default)
 		)
 		(uuid "fb9e7ac9-bf21-52e1-9918-18f0081a9d67")
-	)
-	(wire
-		(pts
-			(xy 240.03 109.22) (xy 241.3 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe069e0d-e876-4e82-8289-8782e9abbb68")
 	)
 	(wire
 		(pts
@@ -6751,9 +6950,31 @@
 		)
 		(uuid "e66e1893-38ed-5ab9-a57e-88ece455ac59")
 	)
+	(global_label "ANSW_SEL"
+		(shape output)
+		(at 251.46 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1299146e-24ee-4e5e-9ffe-75f5c1a96f3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 239.0406 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "VDIV_6S_OUT"
 		(shape passive)
-		(at 226.06 146.05 180)
+		(at 207.01 146.05 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -6762,7 +6983,7 @@
 		)
 		(uuid "1691bae1-6742-5a59-b2c1-97e7a59cc693")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.06 146.05 0)
+			(at 207.01 146.05 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -6851,9 +7072,31 @@
 			)
 		)
 	)
+	(global_label "ANSW_SEL"
+		(shape output)
+		(at 252.73 139.7 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3069f98e-aafa-4181-b6f3-14571e336c35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.3106 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "VOUT_3S"
 		(shape input)
-		(at 199.39 101.6 0)
+		(at 184.15 101.6 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -6862,7 +7105,7 @@
 		)
 		(uuid "306a72bb-0d98-549b-ac75-4e0ddb5bd386")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.39 101.6 0)
+			(at 184.15 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6911,6 +7154,26 @@
 			)
 		)
 	)
+	(global_label "VDIV_6S_OUT"
+		(shape input)
+		(at 275.59 134.62 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "39e50664-107f-48e1-a7d0-bcb55bf6d6af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 275.59 134.62 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "RESET_N"
 		(shape passive)
 		(at 20.32 176.53 0)
@@ -6933,7 +7196,7 @@
 	)
 	(global_label "+12V"
 		(shape input)
-		(at 160.02 101.6 0)
+		(at 156.21 101.6 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -6942,7 +7205,7 @@
 		)
 		(uuid "49b80486-2b53-5404-b419-e2fe1dbdf8d0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.02 101.6 0)
+			(at 156.21 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6991,29 +7254,9 @@
 			)
 		)
 	)
-	(global_label "VDIV_6S_IN"
-		(shape input)
-		(at 240.03 144.78 180)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify right)
-		)
-		(uuid "5e249aa0-c086-5d0f-a6cf-47a8d629ee16")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 240.03 144.78 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "VOUT_6S"
 		(shape input)
-		(at 199.39 137.16 0)
+		(at 184.15 137.16 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -7022,7 +7265,7 @@
 		)
 		(uuid "650e16d0-5c9a-5332-bee4-05d4ea00fe50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 199.39 137.16 0)
+			(at 184.15 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7073,16 +7316,16 @@
 	)
 	(global_label "ADC_VOUT_3S"
 		(shape output)
-		(at 265.43 114.3 0)
+		(at 217.17 133.35 180)
 		(effects
 			(font
 				(size 1.1 1.1)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "7d7efdc7-f318-529d-a616-3a96b612e331")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 114.3 0)
+			(at 217.17 133.35 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7093,7 +7336,7 @@
 	)
 	(global_label "VDIV_3S_IN"
 		(shape passive)
-		(at 185.42 110.49 180)
+		(at 179.07 110.49 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -7102,7 +7345,7 @@
 		)
 		(uuid "8259dd7f-4f68-5ac2-8a0a-12805e4c0d03")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 185.42 110.49 0)
+			(at 179.07 110.49 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7153,7 +7396,7 @@
 	)
 	(global_label "+24V"
 		(shape input)
-		(at 160.02 137.16 0)
+		(at 156.21 137.16 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -7162,7 +7405,7 @@
 		)
 		(uuid "9177696f-7799-56d8-86c9-2fa55e843273")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.02 137.16 0)
+			(at 156.21 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7193,7 +7436,7 @@
 	)
 	(global_label "VDIV_3S_IN"
 		(shape input)
-		(at 265.43 109.22 0)
+		(at 240.03 102.87 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -7202,7 +7445,7 @@
 		)
 		(uuid "9613190e-de83-5e5b-b829-9eb1a8ac177f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 109.22 0)
+			(at 240.03 102.87 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7213,49 +7456,7 @@
 	)
 	(global_label "ANSW_SEL"
 		(shape output)
-		(at 243.84 135.89 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "98f50534-ef58-4284-bbb9-36026a7eeaab")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.4206 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "VDIV_6S_OUT"
-		(shape input)
-		(at 265.43 149.86 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "9ced796f-13e9-5388-bdc1-b89d32d436fd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 149.86 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "ANSW_SEL"
-		(shape output)
-		(at 242.57 101.6 180)
+		(at 217.17 107.95 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7265,7 +7466,7 @@
 		)
 		(uuid "9f6605fc-eb2d-4a47-bee4-c2ab44b15f3e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 230.1506 101.6 0)
+			(at 204.7506 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7357,7 +7558,7 @@
 	)
 	(global_label "VDIV_6S_IN"
 		(shape passive)
-		(at 186.69 146.05 180)
+		(at 179.07 146.05 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -7366,27 +7567,7 @@
 		)
 		(uuid "bb51a780-6ac0-5c07-9fbf-083b887f89af")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 186.69 146.05 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "ADC_VIN_6S"
-		(shape output)
-		(at 265.43 144.78 0)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify left)
-		)
-		(uuid "bc35935c-88ac-5008-8dfe-9e32a99e6666")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 265.43 144.78 0)
+			(at 179.07 146.05 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7397,7 +7578,7 @@
 	)
 	(global_label "ADC_VIN_3S"
 		(shape output)
-		(at 240.03 109.22 180)
+		(at 217.17 100.33 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -7406,7 +7587,7 @@
 		)
 		(uuid "bd059549-ac9a-5f0e-bbe3-038bbe938391")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 240.03 109.22 0)
+			(at 217.17 100.33 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7499,7 +7680,7 @@
 	)
 	(global_label "VDIV_3S_OUT"
 		(shape passive)
-		(at 224.79 110.49 180)
+		(at 207.01 110.49 180)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -7508,7 +7689,7 @@
 		)
 		(uuid "caaca42a-3680-5259-adb3-e76869880c42")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 224.79 110.49 0)
+			(at 207.01 110.49 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7529,6 +7710,26 @@
 		(uuid "cc76b258-be9d-5cc8-87e3-4fe2f600a335")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 191.77 48.26 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ADC_VOUT_6S"
+		(shape output)
+		(at 252.73 132.08 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "d1183caa-4bce-444b-9c50-96f7ef731ac2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 252.73 132.08 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7577,6 +7778,46 @@
 			)
 		)
 	)
+	(global_label "ADC_VIN_6S"
+		(shape output)
+		(at 251.46 99.06 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "d3fa69f4-02a6-40f5-b8f8-546dc6af42f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.46 99.06 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VDIV_6S_IN"
+		(shape input)
+		(at 274.32 101.6 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "d89df8a3-e0b2-4ff4-9d98-f6003e1d7501")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 101.6 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "STATUS_LED"
 		(shape passive)
 		(at 133.35 166.37 0)
@@ -7597,6 +7838,28 @@
 			)
 		)
 	)
+	(global_label "ANSW_SEL"
+		(shape output)
+		(at 217.17 140.97 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e498f80f-1a53-4627-b52a-352125f813c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 204.7506 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "ADC_VIN_6S"
 		(shape passive)
 		(at 133.35 69.85 0)
@@ -7609,26 +7872,6 @@
 		(uuid "e5ce7a4b-3306-52aa-88bc-04bbd644cbc9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 133.35 69.85 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "ADC_VOUT_6S"
-		(shape output)
-		(at 240.03 149.86 180)
-		(effects
-			(font
-				(size 1.1 1.1)
-			)
-			(justify right)
-		)
-		(uuid "e6c34389-2989-50bd-8421-ecc37e65b1be")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 240.03 149.86 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7659,16 +7902,16 @@
 	)
 	(global_label "VDIV_3S_OUT"
 		(shape input)
-		(at 240.03 114.3 180)
+		(at 240.03 135.89 0)
 		(effects
 			(font
 				(size 1.1 1.1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "ee6c662c-8ec1-5a56-8323-032697d127ae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 240.03 114.3 0)
+			(at 240.03 135.89 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7791,117 +8034,6 @@
 			(justify left)
 		)
 		(uuid "ba76b3c3-0195-5772-b151-628edb142a7c")
-	)
-	(symbol
-		(lib_id "DRC_Power:C_Small")
-		(at 259.08 132.08 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "061c629f-6291-5235-bf37-4b83a2ec0fa9")
-		(property "Reference" "C56"
-			(at 259.08 127.381 90)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-		)
-		(property "Value" "100n / 50V"
-			(at 259.08 129.3495 90)
-			(effects
-				(font
-					(size 1.02 1.02)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 259.08 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 259.08 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 259.08 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 259.08 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 259.08 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Assembly" "PCBA"
-			(at 259.08 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rating" "50V X7R 10%"
-			(at 259.08 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 259.08 132.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "24c39ce6-f17d-5fd3-8c0c-798236fbba38")
-		)
-		(pin "2"
-			(uuid "8066021c-23b2-5755-b916-1867afad3e8a")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
-					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
@@ -8204,15 +8336,15 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 199.39 123.19 0)
+		(at 264.16 146.05 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "1544cdbf-4af1-56c8-8ea9-85e932018178")
-		(property "Reference" "#PWR2608"
-			(at 199.39 123.19 0)
+		(uuid "0f7f719d-23ba-406c-9b41-f4d6415b3cd3")
+		(property "Reference" "#PWR02647"
+			(at 264.16 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8221,7 +8353,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 199.39 127 0)
+			(at 264.16 149.86 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -8230,7 +8362,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 199.39 123.19 0)
+			(at 264.16 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8238,7 +8370,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 123.19 0)
+			(at 264.16 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8246,7 +8378,70 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 123.19 0)
+			(at 264.16 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdfa99fc-4f4f-45b4-81af-0d865bbc971c")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02647")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 184.15 123.19 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1544cdbf-4af1-56c8-8ea9-85e932018178")
+		(property "Reference" "#PWR2608"
+			(at 184.15 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 127 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8527,7 +8722,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
 			(at 63.5 148.59 0)
 			(effects
 				(font
@@ -8544,7 +8739,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "GRM188F11H104ZA01"
 			(at 63.5 148.59 0)
 			(effects
 				(font
@@ -8553,7 +8748,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Murata"
 			(at 63.5 148.59 0)
 			(effects
 				(font
@@ -8571,7 +8766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X7R 10%"
+		(property "Rating" "50V F (JIS) +80%/-20%"
 			(at 63.5 148.59 0)
 			(effects
 				(font
@@ -8580,7 +8775,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" ""
 			(at 63.5 148.59 0)
 			(effects
 				(font
@@ -8599,6 +8794,117 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:C_Small")
+		(at 233.68 125.73 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1bce857f-cb6c-4906-a48b-1599ae6f50a8")
+		(property "Reference" "C57"
+			(at 233.68 121.031 90)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+		)
+		(property "Value" "100n / 50V"
+			(at 233.68 122.9995 90)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 233.68 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
+			(at 233.68 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188F11H104ZA01"
+			(at 233.68 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 233.68 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly" "PCBA"
+			(at 233.68 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V F (JIS) +80%/-20%"
+			(at 233.68 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 233.68 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ca44e5c8-049a-4894-9d46-939d9b0409b1")
+		)
+		(pin "2"
+			(uuid "9bd99b5f-9081-4336-800c-0e561512c122")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -9072,8 +9378,106 @@
 		)
 	)
 	(symbol
+		(lib_id "DRC_Power:DG2002EDL-T1-GE3")
+		(at 262.89 102.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29fa7dc0-1063-4b91-a38f-936f33631c70")
+		(property "Reference" "U8"
+			(at 281.94 95.5292 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DG2002EDL-T1-GE3"
+			(at 281.94 98.0692 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
+			(at 262.89 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/76624/dg2002e.pdf"
+			(at 262.89 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Vishay Siliconix SPDT analog switch with power-off protection, 1.8 V to 5.5 V, SC-70-6. IN low connects COM to NC. IN high connects COM to NO."
+			(at 262.89 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 262.89 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "DG2002EDL-T1-GE3"
+			(at 262.89 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "9e3411db-9e2d-4e0d-a7c7-a86600638424")
+		)
+		(pin "6"
+			(uuid "99367331-8175-40e9-97d5-817e654382ae")
+		)
+		(pin "1"
+			(uuid "71c7f24d-c3ca-4219-9d15-1811cbbbe9f1")
+		)
+		(pin "4"
+			(uuid "648d897c-478e-43dc-9703-d3047f8b4cda")
+		)
+		(pin "5"
+			(uuid "d3d9412f-4b41-4b91-9c79-9f6fa0469495")
+		)
+		(pin "2"
+			(uuid "506156bf-1990-4912-b16b-a8bfca4ceeb4")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:D_Zener_Small")
-		(at 186.69 119.38 270)
+		(at 179.07 119.38 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9081,7 +9485,7 @@
 		(dnp no)
 		(uuid "2acc533d-89a3-52df-a396-eba32999d358")
 		(property "Reference" "D7"
-			(at 186.69 125.857 90)
+			(at 179.07 125.857 90)
 			(effects
 				(font
 					(size 0.98 0.98)
@@ -9089,7 +9493,7 @@
 			)
 		)
 		(property "Value" "BZT52C5V1-7-F"
-			(at 186.69 127.8255 90)
+			(at 179.07 127.8255 90)
 			(effects
 				(font
 					(size 0.98 0.98)
@@ -9097,7 +9501,7 @@
 			)
 		)
 		(property "Footprint" "DRC_Power:D_SOD-123_HandSolder"
-			(at 186.69 119.38 90)
+			(at 179.07 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9106,7 +9510,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds18004.pdf"
-			(at 186.69 119.38 90)
+			(at 179.07 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9115,7 +9519,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 186.69 119.38 0)
+			(at 179.07 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9123,7 +9527,7 @@
 			)
 		)
 		(property "MPN" "BZT52C5V1-7-F"
-			(at 186.69 119.38 90)
+			(at 179.07 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9132,7 +9536,7 @@
 			)
 		)
 		(property "Manufacturer" "Diodes Incorporated"
-			(at 186.69 119.38 90)
+			(at 179.07 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9141,7 +9545,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 186.69 119.38 90)
+			(at 179.07 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9150,7 +9554,7 @@
 			)
 		)
 		(property "Rating" "5.1V nominal; existing zener-to-GND topology retained"
-			(at 186.69 119.38 90)
+			(at 179.07 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9175,7 +9579,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 160.02 106.68 0)
+		(at 156.21 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9183,7 +9587,7 @@
 		(dnp no)
 		(uuid "2ad082b8-24a5-5a67-8188-99ca8a2150c5")
 		(property "Reference" "R51"
-			(at 162.56 105.6005 0)
+			(at 158.75 105.6005 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -9192,7 +9596,7 @@
 			)
 		)
 		(property "Value" "22k 0.1%"
-			(at 162.56 107.569 0)
+			(at 158.75 107.569 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -9201,7 +9605,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9210,7 +9614,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9219,7 +9623,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9227,7 +9631,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0722KL"
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9236,7 +9640,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9245,7 +9649,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9254,7 +9658,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9263,7 +9667,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 160.02 106.68 0)
+			(at 156.21 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9350,16 +9754,32 @@
 		)
 	)
 	(symbol
-		(lib_id "DRC_Power:GND")
-		(at 250.19 121.92 0)
+		(lib_id "DRC_Power:DG2002EDL-T1-GE3")
+		(at 228.6 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
+		(in_bom yes)
+		(on_board yes)
 		(dnp no)
-		(uuid "373d59bf-1b57-5e41-94b0-4b63819d5f9a")
-		(property "Reference" "#PWR2613"
-			(at 250.19 121.92 0)
+		(uuid "33d85bd5-e178-4a9b-920d-9b7d386d52d9")
+		(property "Reference" "U3"
+			(at 217.678 112.014 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DG2002EDL-T1-GE3"
+			(at 217.678 114.554 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
+			(at 228.6 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9367,46 +9787,64 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 250.19 125.73 0)
+		(property "Datasheet" "https://www.vishay.com/docs/76624/dg2002e.pdf"
+			(at 228.6 104.14 0)
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
-			(at 250.19 121.92 0)
+		(property "Description" "Vishay Siliconix SPDT analog switch with power-off protection, 1.8 V to 5.5 V, SC-70-6. IN low connects COM to NC. IN high connects COM to NO."
+			(at 228.6 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 250.19 121.92 0)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 228.6 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Description" ""
-			(at 250.19 121.92 0)
+		(property "MPN" "DG2002EDL-T1-GE3"
+			(at 228.6 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
+		)
+		(pin "3"
+			(uuid "319a52c1-19a3-44cd-b506-1b55b2f6c868")
+		)
+		(pin "6"
+			(uuid "8793a802-f98a-4913-a181-75a65cf7d017")
 		)
 		(pin "1"
-			(uuid "dc5a0e59-b050-5026-aa85-09260ea3399b")
+			(uuid "6ea6c3cd-578a-4f04-b253-befa4b5fd332")
+		)
+		(pin "4"
+			(uuid "f780abb8-e9e3-43b2-ba7e-416f5f7dbdd6")
+		)
+		(pin "5"
+			(uuid "76b89297-b73d-4893-8a08-f3825df23b33")
+		)
+		(pin "2"
+			(uuid "6485fce6-f92a-4c0a-b3fa-494348016c4f")
 		)
 		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
+			(project ""
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
-					(reference "#PWR2613")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -9527,7 +9965,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 261.62 97.79 0)
+		(at 236.22 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -9535,7 +9973,7 @@
 		(dnp no)
 		(uuid "3bc7fc9c-935d-5889-af64-6354ba47d7a3")
 		(property "Reference" "#PWR2614"
-			(at 261.62 97.79 0)
+			(at 236.22 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9544,7 +9982,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 261.62 101.6 0)
+			(at 236.22 97.79 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -9553,7 +9991,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 97.79 0)
+			(at 236.22 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9561,7 +9999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 97.79 0)
+			(at 236.22 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9569,7 +10007,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 261.62 97.79 0)
+			(at 236.22 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9624,7 +10062,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
 			(at 135.89 148.59 0)
 			(effects
 				(font
@@ -9641,7 +10079,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "GRM188F11H104ZA01"
 			(at 135.89 148.59 0)
 			(effects
 				(font
@@ -9650,7 +10088,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Murata"
 			(at 135.89 148.59 0)
 			(effects
 				(font
@@ -9668,7 +10106,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X7R 10%"
+		(property "Rating" "50V F (JIS) +80%/-20%"
 			(at 135.89 148.59 0)
 			(effects
 				(font
@@ -9677,7 +10115,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" ""
 			(at 135.89 148.59 0)
 			(effects
 				(font
@@ -10367,6 +10805,103 @@
 		)
 	)
 	(symbol
+		(lib_id "DRC_Power:DG2002EDL-T1-GE3")
+		(at 228.6 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5e648c57-d7a7-4d14-92b5-e29ee28a1acd")
+		(property "Reference" "U11"
+			(at 217.932 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DG2002EDL-T1-GE3"
+			(at 217.932 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
+			(at 228.6 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/76624/dg2002e.pdf"
+			(at 228.6 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Vishay Siliconix SPDT analog switch with power-off protection, 1.8 V to 5.5 V, SC-70-6. IN low connects COM to NC. IN high connects COM to NO."
+			(at 228.6 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 228.6 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "DG2002EDL-T1-GE3"
+			(at 228.6 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "a4f5b47e-69a4-4ab4-a1d9-93a8f669fc6f")
+		)
+		(pin "6"
+			(uuid "38407201-b0e3-4237-bb3e-c6c65d1eb355")
+		)
+		(pin "1"
+			(uuid "ecda9710-4bff-4252-b744-28cc05466284")
+		)
+		(pin "4"
+			(uuid "dd0f75f4-d818-4c18-b61b-cf27903704dd")
+		)
+		(pin "5"
+			(uuid "4afb425b-66d1-4cb0-be79-60e7091c3a6e")
+		)
+		(pin "2"
+			(uuid "84ecb47b-3220-4bc9-99e4-655d10a78972")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:SW_Push")
 		(at 20.32 181.61 270)
 		(unit 1)
@@ -10741,6 +11276,179 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 264.16 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "64704f13-709e-4e33-9840-e5dc8c60ab6b")
+		(property "Reference" "#PWR02646"
+			(at 264.16 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 264.16 119.38 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 264.16 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "506115d7-aaed-4d37-8240-224831bb5b57")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02646")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:C_Small")
+		(at 269.24 124.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "665a4836-4d79-4095-a99b-32341653ac08")
+		(property "Reference" "C59"
+			(at 269.24 119.761 90)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+		)
+		(property "Value" "100n / 50V"
+			(at 269.24 121.7295 90)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 269.24 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
+			(at 269.24 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188F11H104ZA01"
+			(at 269.24 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 269.24 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly" "PCBA"
+			(at 269.24 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V F (JIS) +80%/-20%"
+			(at 269.24 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 269.24 124.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "42d67001-01e8-4d9c-8aa9-59c82666f6e5")
+		)
+		(pin "2"
+			(uuid "04cbe486-7476-4e1e-bdca-673403c13400")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:GND")
 		(at 116.84 154.94 0)
 		(unit 1)
@@ -10909,7 +11617,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 160.02 154.94 0)
+		(at 156.21 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10917,7 +11625,7 @@
 		(dnp no)
 		(uuid "6bf96843-1373-50e3-95a3-0e5c8fb36b51")
 		(property "Reference" "R56"
-			(at 162.56 153.8605 0)
+			(at 157.988 152.908 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -10926,7 +11634,7 @@
 			)
 		)
 		(property "Value" "4.7k 0.1%"
-			(at 162.56 155.829 0)
+			(at 157.988 155.448 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -10935,7 +11643,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10944,7 +11652,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10953,7 +11661,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10961,7 +11669,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD074K7L"
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10970,7 +11678,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10979,7 +11687,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10988,7 +11696,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10997,7 +11705,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 160.02 154.94 0)
+			(at 156.21 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11015,6 +11723,131 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 228.6 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "71e89995-5a4e-4e40-9a26-b6dd95e2c377")
+		(property "Reference" "#PWR02633"
+			(at 228.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 228.6 118.11 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 228.6 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a94f3362-ada0-486d-a4d9-1d1c7c438914")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02633")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 262.89 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "7710d116-2f06-42f3-aaa8-b4ab543360ff")
+		(property "Reference" "#PWR02643"
+			(at 262.89 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 262.89 87.376 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09394d09-a3ef-4435-bd54-2ef614b0e690")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02643")
 					(unit 1)
 				)
 			)
@@ -11246,7 +12079,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:C_Small")
-		(at 259.08 96.52 90)
+		(at 233.68 92.71 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11254,7 +12087,7 @@
 		(dnp no)
 		(uuid "794d6563-19ef-5826-8e58-191ed78f2dab")
 		(property "Reference" "C55"
-			(at 259.08 91.821 90)
+			(at 233.68 88.011 90)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11262,7 +12095,7 @@
 			)
 		)
 		(property "Value" "100n / 50V"
-			(at 259.08 93.7895 90)
+			(at 233.68 89.9795 90)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11270,7 +12103,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 259.08 96.52 90)
+			(at 233.68 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11278,8 +12111,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 259.08 96.52 90)
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
+			(at 233.68 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11288,15 +12121,15 @@
 			)
 		)
 		(property "Description" ""
-			(at 259.08 96.52 0)
+			(at 233.68 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
-			(at 259.08 96.52 90)
+		(property "MPN" "GRM188F11H104ZA01"
+			(at 233.68 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11304,8 +12137,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
-			(at 259.08 96.52 90)
+		(property "Manufacturer" "Murata"
+			(at 233.68 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11314,7 +12147,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 259.08 96.52 90)
+			(at 233.68 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11322,8 +12155,8 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X7R 10%"
-			(at 259.08 96.52 90)
+		(property "Rating" "50V F (JIS) +80%/-20%"
+			(at 233.68 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11331,8 +12164,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
-			(at 259.08 96.52 90)
+		(property "LCSC" ""
+			(at 233.68 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11470,7 +12303,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 199.39 154.94 0)
+		(at 184.15 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11478,7 +12311,7 @@
 		(dnp no)
 		(uuid "7f21b36c-6129-5097-aa7f-0ae89490b86a")
 		(property "Reference" "R58"
-			(at 201.93 153.8605 0)
+			(at 185.928 153.416 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11487,7 +12320,7 @@
 			)
 		)
 		(property "Value" "4.7k 0.1%"
-			(at 201.93 155.829 0)
+			(at 186.182 155.702 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11496,7 +12329,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11505,7 +12338,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11514,7 +12347,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11522,7 +12355,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD074K7L"
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11531,7 +12364,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11540,7 +12373,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11549,7 +12382,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11558,7 +12391,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 199.39 154.94 0)
+			(at 184.15 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11583,7 +12416,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 160.02 119.38 0)
+		(at 156.21 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11591,7 +12424,7 @@
 		(dnp no)
 		(uuid "8161d8ac-8850-5edd-a314-0a6bedefd9fd")
 		(property "Reference" "R52"
-			(at 162.56 118.3005 0)
+			(at 157.988 117.094 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11600,7 +12433,7 @@
 			)
 		)
 		(property "Value" "4.7k 0.1%"
-			(at 162.56 120.269 0)
+			(at 157.48 119.888 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -11609,7 +12442,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11618,7 +12451,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11627,7 +12460,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11635,7 +12468,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD074K7L"
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11644,7 +12477,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11653,7 +12486,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11662,7 +12495,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11671,7 +12504,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 160.02 119.38 0)
+			(at 156.21 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12047,7 +12880,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 160.02 142.24 0)
+		(at 156.21 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12055,7 +12888,7 @@
 		(dnp no)
 		(uuid "8cc75f5e-b4ea-54ba-9ea0-efad963eb637")
 		(property "Reference" "R55"
-			(at 162.56 141.1605 0)
+			(at 158.75 141.1605 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -12064,7 +12897,7 @@
 			)
 		)
 		(property "Value" "22k 0.1%"
-			(at 162.56 143.129 0)
+			(at 158.75 143.129 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -12073,7 +12906,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12082,7 +12915,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12091,7 +12924,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12099,7 +12932,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0722KL"
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12108,7 +12941,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12117,7 +12950,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12126,7 +12959,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12135,7 +12968,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 160.02 142.24 0)
+			(at 156.21 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12159,8 +12992,106 @@
 		)
 	)
 	(symbol
+		(lib_id "DRC_Power:DG2002EDL-T1-GE3")
+		(at 264.16 135.89 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d5745fd-13cb-4a48-a87c-04b9e6f5b348")
+		(property "Reference" "U9"
+			(at 283.21 128.5492 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DG2002EDL-T1-GE3"
+			(at 283.21 131.0892 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6_Handsoldering"
+			(at 264.16 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/76624/dg2002e.pdf"
+			(at 264.16 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Vishay Siliconix SPDT analog switch with power-off protection, 1.8 V to 5.5 V, SC-70-6. IN low connects COM to NC. IN high connects COM to NO."
+			(at 264.16 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Vishay Siliconix"
+			(at 264.16 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "DG2002EDL-T1-GE3"
+			(at 264.16 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "8218e8fa-10bb-432f-b915-9a3b0ce5534e")
+		)
+		(pin "6"
+			(uuid "c581649e-41cb-4330-9a73-5437e20ac38e")
+		)
+		(pin "1"
+			(uuid "02d23da8-47f2-45aa-a845-7f0ee8546179")
+		)
+		(pin "4"
+			(uuid "bab8b16e-b8a3-4417-83b9-236f8c71fecb")
+		)
+		(pin "5"
+			(uuid "d2290b2c-0b61-485d-b689-f32de6ec211c")
+		)
+		(pin "2"
+			(uuid "eb0239ed-e5b2-4af3-ab03-4a6d37be05dc")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:D_Zener_Small")
-		(at 226.06 119.38 270)
+		(at 207.01 119.38 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12168,7 +13099,7 @@
 		(dnp no)
 		(uuid "8e35f325-fa89-5355-8027-c50a9c69b52d")
 		(property "Reference" "D8"
-			(at 226.06 125.857 90)
+			(at 207.01 125.857 90)
 			(effects
 				(font
 					(size 0.98 0.98)
@@ -12176,7 +13107,7 @@
 			)
 		)
 		(property "Value" "BZT52C5V1-7-F"
-			(at 226.06 127.8255 90)
+			(at 207.01 127.8255 90)
 			(effects
 				(font
 					(size 0.98 0.98)
@@ -12184,7 +13115,7 @@
 			)
 		)
 		(property "Footprint" "DRC_Power:D_SOD-123_HandSolder"
-			(at 226.06 119.38 90)
+			(at 207.01 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12193,7 +13124,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds18004.pdf"
-			(at 226.06 119.38 90)
+			(at 207.01 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12202,7 +13133,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 119.38 0)
+			(at 207.01 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12210,7 +13141,7 @@
 			)
 		)
 		(property "MPN" "BZT52C5V1-7-F"
-			(at 226.06 119.38 90)
+			(at 207.01 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12219,7 +13150,7 @@
 			)
 		)
 		(property "Manufacturer" "Diodes Incorporated"
-			(at 226.06 119.38 90)
+			(at 207.01 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12228,7 +13159,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 226.06 119.38 90)
+			(at 207.01 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12237,7 +13168,7 @@
 			)
 		)
 		(property "Rating" "5.1V nominal; existing zener-to-GND topology retained"
-			(at 226.06 119.38 90)
+			(at 207.01 119.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12261,130 +13192,16 @@
 		)
 	)
 	(symbol
-		(lib_id "DRC_Power:TMUX2821DSGR")
-		(at 252.73 147.32 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "95c7b92e-26da-5f2a-b669-a4ba52387441")
-		(property "Reference" "U9"
-			(at 269.24 135.89 0)
-			(effects
-				(font
-					(size 0.99 0.99)
-				)
-			)
-		)
-		(property "Value" "TMUX2821DSGR"
-			(at 269.24 137.8585 0)
-			(effects
-				(font
-					(size 0.99 0.99)
-				)
-			)
-		)
-		(property "Footprint" "DRC_Power:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_HandReflow"
-			(at 252.73 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmux2821.pdf"
-			(at 252.73 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 252.73 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TMUX2821DSGR"
-			(at 252.73 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 252.73 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Assembly" "PCBA"
-			(at 252.73 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c7bfdf90-268e-5819-87c2-7d22c917bdfa")
-		)
-		(pin "2"
-			(uuid "229806b4-51a4-5fe8-820b-766dcd2db9d7")
-		)
-		(pin "5"
-			(uuid "41cc95da-f38f-57fc-a2da-5e768ba398ac")
-		)
-		(pin "6"
-			(uuid "13b8c9c3-4137-54fd-8a8b-072f7a7ee709")
-		)
-		(pin "7"
-			(uuid "e0cb73df-d2c2-5c41-b130-dd41cbdd7cc7")
-		)
-		(pin "3"
-			(uuid "6f1fe99b-2e1c-59f4-8ea9-e15fad669d78")
-		)
-		(pin "8"
-			(uuid "d4c9ca35-2c61-5310-8273-1333c1d6ccdf")
-		)
-		(pin "4"
-			(uuid "e8bd6467-f0dd-5cfe-aa33-94a5efd81602")
-		)
-		(pin "9"
-			(uuid "becfd11c-c7e3-5b08-8c26-7bc90119c15c")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
-					(reference "U9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 252.73 132.08 0)
+		(lib_id "DRC_Power:GND")
+		(at 271.78 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "9794d8c1-84ad-5d16-8963-9cbf1c44c1d8")
-		(property "Reference" "#PWR2621"
-			(at 252.73 132.08 0)
+		(uuid "97b5c730-1634-4759-a6b5-7a7b03c71ae9")
+		(property "Reference" "#PWR02648"
+			(at 271.78 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12392,16 +13209,17 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V"
-			(at 252.73 127 0)
+		(property "Value" "GND"
+			(at 271.78 129.54 0)
 			(effects
 				(font
 					(size 1.05 1.05)
 				)
+				(hide yes)
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 132.08 0)
+			(at 271.78 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12409,7 +13227,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 132.08 0)
+			(at 271.78 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12417,7 +13235,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 252.73 132.08 0)
+			(at 271.78 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12425,12 +13243,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d3c0d16-828f-5205-9da3-bc416c4cf495")
+			(uuid "ce72269d-b84f-4949-a307-b8adeb184e6a")
 		)
 		(instances
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
-					(reference "#PWR2621")
+					(reference "#PWR02648")
 					(unit 1)
 				)
 			)
@@ -12501,7 +13319,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:C_Small")
-		(at 172.72 118.11 0)
+		(at 166.37 118.11 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12509,7 +13327,7 @@
 		(dnp no)
 		(uuid "a055e1d1-7b47-4d61-a459-08f5894d3b85")
 		(property "Reference" "C26"
-			(at 175.26 117.0305 0)
+			(at 168.91 117.0305 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -12518,7 +13336,7 @@
 			)
 		)
 		(property "Value" "4.7u / 50V"
-			(at 175.26 118.999 0)
+			(at 168.91 118.999 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -12527,7 +13345,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 172.72 118.11 0)
+			(at 166.37 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12536,7 +13354,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12L"
-			(at 172.72 118.11 0)
+			(at 166.37 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12545,7 +13363,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 118.11 0)
+			(at 166.37 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12553,7 +13371,7 @@
 			)
 		)
 		(property "MPN" "GRM31CR71H475KA12L"
-			(at 172.72 118.11 0)
+			(at 166.37 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12562,7 +13380,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 172.72 118.11 0)
+			(at 166.37 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12571,7 +13389,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 172.72 118.11 0)
+			(at 166.37 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12580,7 +13398,7 @@
 			)
 		)
 		(property "Rating" "50V X7R 10%"
-			(at 172.72 118.11 0)
+			(at 166.37 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12605,7 +13423,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:D_Zener_Small")
-		(at 186.69 154.94 270)
+		(at 179.07 154.94 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12613,7 +13431,7 @@
 		(dnp no)
 		(uuid "a1785631-7799-58ca-9648-0cae1085ea60")
 		(property "Reference" "D9"
-			(at 186.69 161.417 90)
+			(at 179.07 161.417 90)
 			(effects
 				(font
 					(size 0.98 0.98)
@@ -12621,7 +13439,7 @@
 			)
 		)
 		(property "Value" "BZT52C5V1-7-F"
-			(at 186.69 163.3855 90)
+			(at 179.07 163.3855 90)
 			(effects
 				(font
 					(size 0.98 0.98)
@@ -12629,7 +13447,7 @@
 			)
 		)
 		(property "Footprint" "DRC_Power:D_SOD-123_HandSolder"
-			(at 186.69 154.94 90)
+			(at 179.07 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12638,7 +13456,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds18004.pdf"
-			(at 186.69 154.94 90)
+			(at 179.07 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12647,7 +13465,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 186.69 154.94 0)
+			(at 179.07 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12655,7 +13473,7 @@
 			)
 		)
 		(property "MPN" "BZT52C5V1-7-F"
-			(at 186.69 154.94 90)
+			(at 179.07 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12664,7 +13482,7 @@
 			)
 		)
 		(property "Manufacturer" "Diodes Incorporated"
-			(at 186.69 154.94 90)
+			(at 179.07 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12673,7 +13491,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 186.69 154.94 90)
+			(at 179.07 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12682,7 +13500,7 @@
 			)
 		)
 		(property "Rating" "5.1V nominal; existing zener-to-GND topology retained"
-			(at 186.69 154.94 90)
+			(at 179.07 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12707,7 +13525,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 252.73 96.52 0)
+		(at 228.6 92.71 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -12715,7 +13533,7 @@
 		(dnp no)
 		(uuid "a18968c8-dd00-57d6-9c96-79b510910831")
 		(property "Reference" "#PWR2623"
-			(at 252.73 96.52 0)
+			(at 228.6 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12724,7 +13542,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 252.73 91.44 0)
+			(at 228.6 87.63 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -12732,7 +13550,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 252.73 96.52 0)
+			(at 228.6 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12740,7 +13558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 252.73 96.52 0)
+			(at 228.6 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12748,7 +13566,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 252.73 96.52 0)
+			(at 228.6 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13245,7 +14063,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:C_Small")
-		(at 172.72 153.67 0)
+		(at 166.37 153.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13253,7 +14071,7 @@
 		(dnp no)
 		(uuid "b9e869ab-3022-4752-891f-b10be148bcc3")
 		(property "Reference" "C24"
-			(at 175.26 152.5905 0)
+			(at 168.91 152.5905 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -13262,7 +14080,7 @@
 			)
 		)
 		(property "Value" "4.7u / 50V"
-			(at 175.26 154.559 0)
+			(at 168.91 154.559 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -13271,7 +14089,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
-			(at 172.72 153.67 0)
+			(at 166.37 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13280,7 +14098,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12L"
-			(at 172.72 153.67 0)
+			(at 166.37 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13289,7 +14107,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 153.67 0)
+			(at 166.37 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13297,7 +14115,7 @@
 			)
 		)
 		(property "MPN" "GRM31CR71H475KA12L"
-			(at 172.72 153.67 0)
+			(at 166.37 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13306,7 +14124,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 172.72 153.67 0)
+			(at 166.37 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13315,7 +14133,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 172.72 153.67 0)
+			(at 166.37 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13324,7 +14142,7 @@
 			)
 		)
 		(property "Rating" "50V X7R 10%"
-			(at 172.72 153.67 0)
+			(at 166.37 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13462,7 +14280,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 199.39 119.38 0)
+		(at 184.15 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13470,7 +14288,7 @@
 		(dnp no)
 		(uuid "babadd9d-6582-54bd-ad27-44f51453386a")
 		(property "Reference" "R54"
-			(at 201.93 118.3005 0)
+			(at 186.182 118.364 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -13479,7 +14297,7 @@
 			)
 		)
 		(property "Value" "4.7k 0.1%"
-			(at 201.93 120.269 0)
+			(at 186.182 120.142 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -13488,7 +14306,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13497,7 +14315,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13506,7 +14324,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13514,7 +14332,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD074K7L"
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13523,7 +14341,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13532,7 +14350,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13541,7 +14359,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13550,7 +14368,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 199.39 119.38 0)
+			(at 184.15 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13568,6 +14386,131 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 228.6 125.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "be663445-9f06-4568-ad2d-8a2eba168de2")
+		(property "Reference" "#PWR02634"
+			(at 228.6 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 228.6 120.65 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 228.6 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aaf9057e-8269-4f21-af19-3f8eb323c59a")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02634")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 228.6 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c07492ea-cc59-4a1f-8cfc-d83cc7e7f256")
+		(property "Reference" "#PWR02642"
+			(at 228.6 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 228.6 151.13 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 228.6 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64619a1f-0a4b-4aba-89c1-a8fe660c771c")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02642")
 					(unit 1)
 				)
 			)
@@ -13740,6 +14683,173 @@
 		)
 	)
 	(symbol
+		(lib_id "DRC_Power:C_Small")
+		(at 194.31 118.11 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cbb58214-ac50-4eb4-8599-9b8040b0767a")
+		(property "Reference" "C37"
+			(at 196.85 117.0305 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u / 50V"
+			(at 196.85 118.999 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 194.31 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12L"
+			(at 194.31 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM31CR71H475KA12L"
+			(at 194.31 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 194.31 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly" "PCBA"
+			(at 194.31 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V X7R 10%"
+			(at 194.31 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a87980cc-e926-4642-bb01-b89c8789e2dd")
+		)
+		(pin "2"
+			(uuid "affde966-2f95-4b88-8cfc-74871cfc0aa8")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 270.51 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "cd1903e5-8a44-4d11-a4e6-0a9bd0be8a25")
+		(property "Reference" "#PWR02645"
+			(at 270.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 270.51 96.52 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 270.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd9c2bd9-e56a-4c06-8041-d79e54293c43")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02645")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:GND")
 		(at 133.35 182.88 0)
 		(unit 1)
@@ -13797,6 +14907,69 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "#PWR2628")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 236.22 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d17fd844-f095-4285-804c-0293de2a0bb9")
+		(property "Reference" "#PWR02641"
+			(at 236.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 236.22 130.81 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 236.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 236.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 236.22 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83473311-d083-4fe1-92ee-f9dc14474c4f")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR02641")
 					(unit 1)
 				)
 			)
@@ -14298,7 +15471,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
 			(at 17.78 148.59 0)
 			(effects
 				(font
@@ -14315,7 +15488,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "GRM188F11H104ZA01"
 			(at 17.78 148.59 0)
 			(effects
 				(font
@@ -14324,7 +15497,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Murata"
 			(at 17.78 148.59 0)
 			(effects
 				(font
@@ -14342,7 +15515,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X7R 10%"
+		(property "Rating" "50V F (JIS) +80%/-20%"
 			(at 17.78 148.59 0)
 			(effects
 				(font
@@ -14351,7 +15524,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" ""
 			(at 17.78 148.59 0)
 			(effects
 				(font
@@ -14377,7 +15550,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 160.02 123.19 0)
+		(at 156.21 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -14385,7 +15558,7 @@
 		(dnp no)
 		(uuid "e08b15dd-933f-5d68-b2f7-ea7115785b86")
 		(property "Reference" "#PWR2632"
-			(at 160.02 123.19 0)
+			(at 156.21 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14394,7 +15567,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 127 0)
+			(at 156.21 127 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -14403,7 +15576,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 123.19 0)
+			(at 156.21 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14411,7 +15584,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 123.19 0)
+			(at 156.21 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14419,7 +15592,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 123.19 0)
+			(at 156.21 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14439,32 +15612,32 @@
 		)
 	)
 	(symbol
-		(lib_id "DRC_Power:D_Zener_Small")
-		(at 226.06 154.94 270)
+		(lib_id "DRC_Power:C_Small")
+		(at 267.97 91.44 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e883bfa2-d9b6-516a-82d7-cb015d14a984")
-		(property "Reference" "D10"
-			(at 226.06 161.417 90)
+		(uuid "e601fb02-dcb2-49b1-aa15-4a59a09dc412")
+		(property "Reference" "C58"
+			(at 267.97 86.741 90)
 			(effects
 				(font
-					(size 0.98 0.98)
+					(size 1.02 1.02)
 				)
 			)
 		)
-		(property "Value" "BZT52C5V1-7-F"
-			(at 226.06 163.3855 90)
+		(property "Value" "100n / 50V"
+			(at 267.97 88.7095 90)
 			(effects
 				(font
-					(size 0.98 0.98)
+					(size 1.02 1.02)
 				)
 			)
 		)
-		(property "Footprint" "DRC_Power:D_SOD-123_HandSolder"
-			(at 226.06 154.94 90)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 267.97 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14472,8 +15645,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds18004.pdf"
-			(at 226.06 154.94 90)
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
+			(at 267.97 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14482,15 +15655,15 @@
 			)
 		)
 		(property "Description" ""
-			(at 226.06 154.94 0)
+			(at 267.97 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "MPN" "BZT52C5V1-7-F"
-			(at 226.06 154.94 90)
+		(property "MPN" "GRM188F11H104ZA01"
+			(at 267.97 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14498,8 +15671,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
-			(at 226.06 154.94 90)
+		(property "Manufacturer" "Murata"
+			(at 267.97 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14508,7 +15681,118 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 226.06 154.94 90)
+			(at 267.97 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V F (JIS) +80%/-20%"
+			(at 267.97 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 267.97 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "709d256c-505b-459e-81f7-36aa479dc09f")
+		)
+		(pin "2"
+			(uuid "496f504e-987b-4bed-9059-77dbf465e70b")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:D_Zener_Small")
+		(at 207.01 154.94 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e883bfa2-d9b6-516a-82d7-cb015d14a984")
+		(property "Reference" "D10"
+			(at 207.01 161.417 90)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "BZT52C5V1-7-F"
+			(at 207.01 163.3855 90)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Footprint" "DRC_Power:D_SOD-123_HandSolder"
+			(at 207.01 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds18004.pdf"
+			(at 207.01 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 207.01 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BZT52C5V1-7-F"
+			(at 207.01 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 207.01 154.94 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly" "PCBA"
+			(at 207.01 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14517,7 +15801,7 @@
 			)
 		)
 		(property "Rating" "5.1V nominal; existing zener-to-GND topology retained"
-			(at 226.06 154.94 90)
+			(at 207.01 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14541,32 +15825,16 @@
 		)
 	)
 	(symbol
-		(lib_id "DRC_Power:TMUX2821DSGR")
-		(at 252.73 111.76 0)
+		(lib_id "DRC_Power:GND")
+		(at 262.89 113.03 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(dnp no)
-		(uuid "ea87eae2-7112-577b-8e39-245013c66dcc")
-		(property "Reference" "U8"
-			(at 269.24 100.33 0)
-			(effects
-				(font
-					(size 0.99 0.99)
-				)
-			)
-		)
-		(property "Value" "TMUX2821DSGR"
-			(at 269.24 102.2985 0)
-			(effects
-				(font
-					(size 0.99 0.99)
-				)
-			)
-		)
-		(property "Footprint" "DRC_Power:WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_HandReflow"
-			(at 252.73 111.76 0)
+		(uuid "ea61391c-969d-41ae-a65b-8b9894525033")
+		(property "Reference" "#PWR02644"
+			(at 262.89 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14574,81 +15842,46 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmux2821.pdf"
-			(at 252.73 111.76 0)
+		(property "Value" "GND"
+			(at 262.89 116.84 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "Description" ""
-			(at 252.73 111.76 0)
+			(at 262.89 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "MPN" "TMUX2821DSGR"
-			(at 252.73 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 252.73 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Assembly" "PCBA"
-			(at 252.73 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
-			(uuid "0d2985d5-d31d-52ca-9b21-5e932c9007ae")
-		)
-		(pin "2"
-			(uuid "d4e72f93-3576-549d-a9b9-8ec0edbb4208")
-		)
-		(pin "5"
-			(uuid "53d9e9b8-7498-52f3-a88b-93da09e24b27")
-		)
-		(pin "6"
-			(uuid "e318e34d-f5f6-54a9-a08c-d536ba4633d0")
-		)
-		(pin "7"
-			(uuid "85c433fb-ef3c-5bd1-8b6d-897f9d51154a")
-		)
-		(pin "3"
-			(uuid "768fff65-c029-55ac-a993-655e50b75123")
-		)
-		(pin "8"
-			(uuid "35540093-d7f8-57a2-974e-2250e1377646")
-		)
-		(pin "4"
-			(uuid "6fe04d7e-1822-57db-a432-4aa05d728d29")
-		)
-		(pin "9"
-			(uuid "8626db42-8e78-54e5-868b-e5ecd586de02")
+			(uuid "982f0ca6-ff15-48a2-b338-0a3f3a84bab3")
 		)
 		(instances
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
-					(reference "U8")
+					(reference "#PWR02644")
 					(unit 1)
 				)
 			)
@@ -14656,7 +15889,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 199.39 106.68 0)
+		(at 184.15 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14664,7 +15897,7 @@
 		(dnp no)
 		(uuid "ed9f9ae6-5d5b-5a26-92df-a3828e1bb6a8")
 		(property "Reference" "R53"
-			(at 201.93 105.6005 0)
+			(at 186.69 105.6005 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -14673,7 +15906,7 @@
 			)
 		)
 		(property "Value" "22k 0.1%"
-			(at 201.93 107.569 0)
+			(at 186.69 107.569 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -14682,7 +15915,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14691,7 +15924,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14700,7 +15933,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14708,7 +15941,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0722KL"
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14717,7 +15950,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14726,7 +15959,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14735,7 +15968,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14744,7 +15977,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 199.39 106.68 0)
+			(at 184.15 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14762,69 +15995,6 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "R53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DRC_Power:GND")
-		(at 261.62 133.35 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "ede2d20c-4b88-503a-bc36-99200368b139")
-		(property "Reference" "#PWR2633"
-			(at 261.62 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 261.62 137.16 0)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 261.62 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.62 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 261.62 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7497fcd5-381d-51ef-a5cd-a19cd0d58c67")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
-					(reference "#PWR2633")
 					(unit 1)
 				)
 			)
@@ -14936,7 +16106,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:R_Small")
-		(at 199.39 142.24 0)
+		(at 184.15 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14944,7 +16114,7 @@
 		(dnp no)
 		(uuid "f0efd0a6-5fde-55f4-b466-57ead819f916")
 		(property "Reference" "R57"
-			(at 201.93 141.1605 0)
+			(at 186.69 141.1605 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -14953,7 +16123,7 @@
 			)
 		)
 		(property "Value" "22k 0.1%"
-			(at 201.93 143.129 0)
+			(at 186.69 143.129 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -14962,7 +16132,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14971,7 +16141,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14980,7 +16150,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14988,7 +16158,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0722KL"
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14997,7 +16167,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15006,7 +16176,7 @@
 			)
 		)
 		(property "Assembly" "PCBA"
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15015,7 +16185,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15024,7 +16194,7 @@
 			)
 		)
 		(property "Rating" "0.1W 75V"
-			(at 199.39 142.24 0)
+			(at 184.15 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15309,6 +16479,110 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:C_Small")
+		(at 194.31 153.67 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f7c085a3-45d1-4de7-a416-e9b7c5e3ebbd")
+		(property "Reference" "C40"
+			(at 196.85 152.5905 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7u / 50V"
+			(at 196.85 154.559 0)
+			(effects
+				(font
+					(size 1.02 1.02)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 194.31 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12L"
+			(at 194.31 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM31CR71H475KA12L"
+			(at 194.31 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 194.31 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Assembly" "PCBA"
+			(at 194.31 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "50V X7R 10%"
+			(at 194.31 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8ba0ef72-f605-4bbf-94c0-bafd65dd0611")
+		)
+		(pin "2"
+			(uuid "746e1e4d-8236-46f4-a573-bdafb0d03a63")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:C_Small")
 		(at 33.02 148.59 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15343,7 +16617,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/GRM188F11H104ZA01.pdf"
 			(at 33.02 148.59 0)
 			(effects
 				(font
@@ -15360,7 +16634,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "GRM188F11H104ZA01"
 			(at 33.02 148.59 0)
 			(effects
 				(font
@@ -15369,7 +16643,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Murata"
 			(at 33.02 148.59 0)
 			(effects
 				(font
@@ -15387,7 +16661,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X7R 10%"
+		(property "Rating" "50V F (JIS) +80%/-20%"
 			(at 33.02 148.59 0)
 			(effects
 				(font
@@ -15396,7 +16670,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" ""
 			(at 33.02 148.59 0)
 			(effects
 				(font
@@ -15422,70 +16696,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 250.19 157.48 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(uuid "f9872ca3-7c12-5782-ac80-fdb410d0431a")
-		(property "Reference" "#PWR2634"
-			(at 250.19 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 250.19 161.29 0)
-			(effects
-				(font
-					(size 1.05 1.05)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 250.19 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 250.19 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 250.19 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "200fc94f-ee26-5551-90af-cc6814b7bb17")
-		)
-		(instances
-			(project "DRC_POWER2026.ver.0.2.0"
-				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
-					(reference "#PWR2634")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DRC_Power:GND")
-		(at 160.02 158.75 0)
+		(at 156.21 158.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -15493,7 +16704,7 @@
 		(dnp no)
 		(uuid "fc1cdfd3-6891-5746-9ad6-7d7072d5b53a")
 		(property "Reference" "#PWR2635"
-			(at 160.02 158.75 0)
+			(at 156.21 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15502,7 +16713,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 162.56 0)
+			(at 156.21 162.56 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -15511,7 +16722,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 158.75 0)
+			(at 156.21 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15519,7 +16730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 158.75 0)
+			(at 156.21 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15527,7 +16738,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 160.02 158.75 0)
+			(at 156.21 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15643,7 +16854,7 @@
 	)
 	(symbol
 		(lib_id "DRC_Power:GND")
-		(at 199.39 158.75 0)
+		(at 184.15 158.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -15651,7 +16862,7 @@
 		(dnp no)
 		(uuid "fdc08651-6640-54fe-893e-c9c7340674c0")
 		(property "Reference" "#PWR2636"
-			(at 199.39 158.75 0)
+			(at 184.15 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15660,7 +16871,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 199.39 162.56 0)
+			(at 184.15 162.56 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -15669,7 +16880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 199.39 158.75 0)
+			(at 184.15 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15677,7 +16888,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 158.75 0)
+			(at 184.15 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15685,7 +16896,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 158.75 0)
+			(at 184.15 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)

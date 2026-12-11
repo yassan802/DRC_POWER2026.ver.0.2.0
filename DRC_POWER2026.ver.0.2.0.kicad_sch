@@ -6235,7 +6235,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31A106KBHNNNE.do"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CB31H106KA12-01A.pdf"
 			(at 167.64 44.45 0)
 			(effects
 				(font
@@ -6252,7 +6252,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "GRM31CB31H106KA12"
 			(at 167.64 44.45 0)
 			(effects
 				(font
@@ -6261,7 +6261,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Murata"
 			(at 167.64 44.45 0)
 			(effects
 				(font
@@ -6279,7 +6279,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X5R 10%"
+		(property "Rating" "50V B (JIS) 10%"
 			(at 167.64 44.45 0)
 			(effects
 				(font
@@ -10637,7 +10637,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31A106KBHNNNE.do"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CB31H106KA12-01A.pdf"
 			(at 181.61 44.45 0)
 			(effects
 				(font
@@ -10654,7 +10654,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31A106KBHNNNE"
+		(property "MPN" "GRM31CB31H106KA12"
 			(at 181.61 44.45 0)
 			(effects
 				(font
@@ -10663,7 +10663,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Murata"
 			(at 181.61 44.45 0)
 			(effects
 				(font
@@ -10681,7 +10681,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "50V X5R 10%"
+		(property "Rating" "50V B (JIS) 10%"
 			(at 181.61 44.45 0)
 			(effects
 				(font
@@ -12708,7 +12708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.kemet.com/"
+		(property "Datasheet" "https://product.tdk.com/ja/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R2A224K115AA"
 			(at 91.44 66.04 0)
 			(effects
 				(font
@@ -12725,7 +12725,7 @@
 				)
 			)
 		)
-		(property "MPN" "C1206C224K1RACTU"
+		(property "MPN" "C3216X7R2A224K115AA"
 			(at 91.44 66.04 0)
 			(effects
 				(font
@@ -12734,7 +12734,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KEMET"
+		(property "Manufacturer" "TDK"
 			(at 91.44 66.04 0)
 			(effects
 				(font
@@ -13166,7 +13166,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.kemet.com/"
+		(property "Datasheet" "https://product.tdk.com/ja/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R2A224K115AA"
 			(at 223.52 66.04 0)
 			(effects
 				(font
@@ -13183,7 +13183,7 @@
 				)
 			)
 		)
-		(property "MPN" "C1206C224K1RACTU"
+		(property "MPN" "C3216X7R2A224K115AA"
 			(at 223.52 66.04 0)
 			(effects
 				(font
@@ -13192,7 +13192,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "KEMET"
+		(property "Manufacturer" "TDK"
 			(at 223.52 66.04 0)
 			(effects
 				(font
@@ -13268,7 +13268,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/capacitor/mlcc"
+		(property "Datasheet" "https://product.tdk.com/ja/search/capacitor/ceramic/mlcc/info?part_no=C3225X5R1A476M250AC"
 			(at 186.69 153.67 0)
 			(effects
 				(font
@@ -13285,7 +13285,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM32ER61A476KE20L"
+		(property "MPN" "C3225X5R1A476M250AC"
 			(at 186.69 153.67 0)
 			(effects
 				(font
@@ -13294,7 +13294,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "TDK"
 			(at 186.69 153.67 0)
 			(effects
 				(font
@@ -13312,7 +13312,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "10V X5R 10%"
+		(property "Rating" "10V X5R 20%"
 			(at 186.69 153.67 0)
 			(effects
 				(font
