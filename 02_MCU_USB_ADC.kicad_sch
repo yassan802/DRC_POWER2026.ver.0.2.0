@@ -8478,7 +8478,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k 1%"
+		(property "Value" "5.1k"
 			(at 45.72 172.339 0)
 			(effects
 				(font
@@ -8704,7 +8704,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n / 50V"
+		(property "Value" "100n"
 			(at 66.04 149.479 0)
 			(effects
 				(font
@@ -9178,7 +9178,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u / 10V"
+		(property "Value" "4.7u"
 			(at 83.82 149.479 0)
 			(effects
 				(font
@@ -9282,7 +9282,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.4k 1%"
+		(property "Value" "2.4k"
 			(at 92.71 172.339 0)
 			(effects
 				(font
@@ -10044,7 +10044,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n / 50V"
+		(property "Value" "100n"
 			(at 138.43 149.479 0)
 			(effects
 				(font
@@ -10605,7 +10605,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u / 10V"
+		(property "Value" "1u"
 			(at 101.6 149.479 0)
 			(effects
 				(font
@@ -12545,7 +12545,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k 1%"
+		(property "Value" "5.1k"
 			(at 71.12 172.339 0)
 			(effects
 				(font
@@ -12783,7 +12783,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k 1%"
+		(property "Value" "1k"
 			(at 135.89 172.339 0)
 			(effects
 				(font
@@ -13727,7 +13727,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330 1%"
+		(property "Value" "330"
 			(at 92.71 182.499 0)
 			(effects
 				(font
@@ -14534,7 +14534,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u / 10V"
+		(property "Value" "4.7u"
 			(at 119.38 149.479 0)
 			(effects
 				(font
@@ -15245,7 +15245,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k 1%"
+		(property "Value" "1k"
 			(at 114.3 172.339 0)
 			(effects
 				(font
@@ -15453,7 +15453,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n / 50V"
+		(property "Value" "100n"
 			(at 20.32 149.479 0)
 			(effects
 				(font
@@ -16018,7 +16018,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7u / 10V"
+		(property "Value" "4.7u"
 			(at 50.8 149.479 0)
 			(effects
 				(font
@@ -16382,7 +16382,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k 1%"
+		(property "Value" "5.1k"
 			(at 22.86 172.339 0)
 			(effects
 				(font
@@ -16599,7 +16599,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n / 50V"
+		(property "Value" "100n"
 			(at 35.56 149.479 0)
 			(effects
 				(font
