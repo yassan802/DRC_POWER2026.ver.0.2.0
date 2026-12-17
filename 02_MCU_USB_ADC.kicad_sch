@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "9.0")
 	(uuid "547194cd-a100-51e7-87d3-f8811fe46327")
-	(paper "A4")
+	(paper "User" 297 248)
 	(title_block
 		(title "MCU / USB / ADC")
 		(date "2026-11-19")
@@ -3867,6 +3867,167 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:Buzzer"
+			(pin_names
+				(offset 0.0254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "BZ"
+				(at 3.81 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Buzzer"
+				(at 3.81 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -0.635 2.54 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at -0.635 2.54 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Buzzer, polarized"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "quartz resonator ceramic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*Buzzer*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Buzzer_0_1"
+				(polyline
+					(pts
+						(xy -1.651 1.905) (xy -1.143 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 2.159) (xy -1.397 1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 3.175)
+					(mid 3.1612 0)
+					(end 0 -3.175)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.175) (xy 0 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Buzzer_1_1"
+				(pin passive line
+					(at -2.54 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+5V"
 			(power)
 			(pin_numbers
@@ -4061,6 +4222,17 @@
 		)
 		(uuid "4d127028-6bf9-5969-96d1-b3a570e2ec8a")
 	)
+	(text "異常判定と鳴動パターンはファームウェアで設定。"
+		(exclude_from_sim no)
+		(at 145 201.93 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "5a5bff53-b215-5c99-99c5-c682ffd67199")
+	)
 	(text "Minima ピン割り当て"
 		(exclude_from_sim no)
 		(at 104.14 49.53 0)
@@ -4096,6 +4268,17 @@
 		)
 		(uuid "afbed350-e41b-56cb-81a4-ba348f7754f7")
 	)
+	(text "4 kHz / 50% PWM。C63・C64で直流を遮断。R64・R66で放電。"
+		(exclude_from_sim no)
+		(at 145 198.12 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "b717ed9c-f025-50da-9f07-16de7f0425c7")
+	)
 	(text "USB書き込み・状態表示"
 		(exclude_from_sim no)
 		(at 16.51 158.75 0)
@@ -4118,6 +4301,18 @@
 			(justify left top)
 		)
 		(uuid "db67ba1c-88f4-58a3-b1d5-f741cabea835")
+	)
+	(text "電圧警報 / 3S・6S"
+		(exclude_from_sim no)
+		(at 145 164 0)
+		(effects
+			(font
+				(size 1.82 1.82)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "e9c7c855-c1ad-5577-ac50-da8fe80a5977")
 	)
 	(text "P407は制御5Vから分圧（旧DRC_POWER2026）。"
 		(exclude_from_sim no)
@@ -4375,10 +4570,6 @@
 		(uuid "029c0ccd-a33f-56b3-ac3b-31dd436620c2")
 	)
 	(no_connect
-		(at 26.67 110.49)
-		(uuid "0d07c1e6-1a92-530e-8292-ad4237bc8305")
-	)
-	(no_connect
 		(at 83.82 49.53)
 		(uuid "18ad8769-2aab-59cd-9ed8-87c590846f4d")
 	)
@@ -4469,10 +4660,6 @@
 	(no_connect
 		(at 190.5 63.5)
 		(uuid "b76e9462-6958-5d8d-b132-76fb13278240")
-	)
-	(no_connect
-		(at 26.67 85.09)
-		(uuid "ba33f672-133f-4fd6-bbf2-6f71804c33dd")
 	)
 	(no_connect
 		(at 33.02 64.77)
@@ -4739,6 +4926,16 @@
 			(type default)
 		)
 		(uuid "17392a3e-4f72-54a0-9d32-1ee74cc601f0")
+	)
+	(wire
+		(pts
+			(xy 262.89 189.23) (xy 262.89 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "189e4dd4-3d96-5142-938e-9505e0d7a944")
 	)
 	(wire
 		(pts
@@ -5042,6 +5239,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 181.61) (xy 226.06 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3463e668-c2fd-5811-9600-f2893452beaf")
+	)
+	(wire
+		(pts
 			(xy 128.27 69.85) (xy 133.35 69.85)
 		)
 		(stroke
@@ -5152,6 +5359,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 190.5) (xy 226.06 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e432822-6221-531e-98d7-aa7db2e6a748")
+	)
+	(wire
+		(pts
 			(xy 156.21 121.92) (xy 156.21 123.19)
 		)
 		(stroke
@@ -5232,6 +5449,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 181.61) (xy 226.06 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48e29cd0-e4fe-4c9d-948a-f57726a8cad1")
+	)
+	(wire
+		(pts
 			(xy 128.27 59.69) (xy 133.35 59.69)
 		)
 		(stroke
@@ -5249,6 +5476,16 @@
 			(type dash)
 		)
 		(uuid "4d85441e-e2d3-535b-a632-ac5c907d1ce4")
+	)
+	(wire
+		(pts
+			(xy 255.27 190.5) (xy 262.89 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dff12ad-9682-5bcd-8617-431012aad6f0")
 	)
 	(wire
 		(pts
@@ -6262,6 +6499,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 191.77) (xy 226.06 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d463adc8-da23-56a7-b386-7bf95bb38bae")
+	)
+	(wire
+		(pts
 			(xy 83.82 118.11) (xy 86.36 118.11)
 		)
 		(stroke
@@ -6369,6 +6616,16 @@
 			(type default)
 		)
 		(uuid "e21808aa-2104-5d9e-ac70-eb43d96ec1fd")
+	)
+	(wire
+		(pts
+			(xy 255.27 181.61) (xy 262.89 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e27e14c0-11ee-468f-b274-c752ee43d029")
 	)
 	(wire
 		(pts
@@ -6639,6 +6896,16 @@
 			(type default)
 		)
 		(uuid "fead7145-d7b8-5d47-bfb9-736100447f44")
+	)
+	(wire
+		(pts
+			(xy 262.89 181.61) (xy 262.89 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6ae583-28e4-426c-a7bf-f0f6913db8f5")
 	)
 	(wire
 		(pts
@@ -7334,6 +7601,26 @@
 			)
 		)
 	)
+	(global_label "BUZZ_6S_PWM"
+		(shape passive)
+		(at 26.67 110.49 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "7b1851d8-9ffd-59ff-b9ed-6678a398b143")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.67 110.49 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "ADC_VOUT_3S"
 		(shape output)
 		(at 217.17 133.35 180)
@@ -7386,6 +7673,26 @@
 		(uuid "84c1991b-0a1c-58a0-ad13-b61b457ac30b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 191.77 55.88 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BUZZ_3S_PWM"
+		(shape passive)
+		(at 26.67 85.09 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "859fcfe9-7ae2-53ec-b245-4feba69735ea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 26.67 85.09 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7466,6 +7773,26 @@
 		(uuid "9613190e-de83-5e5b-b829-9eb1a8ac177f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 240.03 102.87 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BUZZ_3S_PWM"
+		(shape passive)
+		(at 213.36 181.61 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "9925a4a5-92e3-5ce7-a5a6-5bf4d94df8ff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 213.36 181.61 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -7912,6 +8239,26 @@
 		(uuid "ea95a926-fd1d-5681-a060-18b8a8897e31")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 86.36 120.65 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BUZZ_6S_PWM"
+		(shape passive)
+		(at 250.19 181.61 180)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify right)
+		)
+		(uuid "ebbe8ea2-e0d5-5e75-9966-f87ef56c08f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.19 181.61 0)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -8931,6 +9278,71 @@
 		)
 	)
 	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 218.44 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1c588b26-df3f-50e6-9420-c6f5d6a5d241")
+		(property "Reference" "#PWR2913"
+			(at 218.44 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 218.44 195.22 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 218.44 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fe3d9e41-5911-5f1c-9db4-4f3bd26b7b0d")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR2913")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 109.22 29.21 0)
 		(unit 1)
@@ -9862,7 +10274,7 @@
 			(uuid "6485fce6-f92a-4c0a-b3fa-494348016c4f")
 		)
 		(instances
-			(project ""
+			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "U3")
 					(unit 1)
@@ -10041,6 +10453,101 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "#PWR2614")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Buzzer")
+		(at 265.43 186.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d82e14b-a531-5fe5-9e01-67572bc6cdc9")
+		(property "Reference" "BZ2"
+			(at 269.24 186.69 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PKHPS0013E4000-A2"
+			(at 265.43 195.58 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DRC_Power:Buzzer_Murata_PKHPS0013E4000-A2_D12.6mm_P5.00mm"
+			(at 265.43 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/PKHPS0013E4000-A2.pdf"
+			(at 265.43 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Murata external-drive 4 kHz THT piezoelectric sounder"
+			(at 265.43 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PKHPS0013E4000-A2"
+			(at 265.43 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 265.43 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Akizuki" "117520"
+			(at 265.43 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "973f11a4-e8aa-59eb-82de-b31b3ce8cc31")
+		)
+		(pin "2"
+			(uuid "78509bb4-3455-58ee-8086-f0ff53c4e414")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "BZ2")
 					(unit 1)
 				)
 			)
@@ -11532,6 +12039,73 @@
 		)
 	)
 	(symbol
+		(lib_id "DRC_Power:R_Small")
+		(at 252.73 181.61 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "687a3ccd-73e0-59e3-8337-7665af6e6568")
+		(property "Reference" "R65"
+			(at 252.73 176.53 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 252.73 178.76 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 252.73 181.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 252.73 181.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 252.73 181.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3fe11a73-388d-54c5-adee-68bce8454e5d")
+		)
+		(pin "2"
+			(uuid "dfac9e30-1c9b-5fd3-a96d-2450990a73af")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:GND")
 		(at 116.84 154.94 0)
 		(unit 1)
@@ -11716,7 +12290,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k 0.1%"
+		(property "Value" "2.2k 0.1%"
 			(at 157.988 155.448 0)
 			(effects
 				(font
@@ -12402,7 +12976,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k 0.1%"
+		(property "Value" "2.2k 0.1%"
 			(at 186.182 155.702 0)
 			(effects
 				(font
@@ -12507,7 +13081,7 @@
 		(dnp no)
 		(uuid "8161d8ac-8850-5edd-a314-0a6bedefd9fd")
 		(property "Reference" "R52"
-			(at 157.988 117.094 0)
+			(at 157.48 118.364 0)
 			(effects
 				(font
 					(size 1.02 1.02)
@@ -13275,6 +13849,73 @@
 		)
 	)
 	(symbol
+		(lib_id "DRC_Power:R_Small")
+		(at 215.9 181.61 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8ee94dc8-7ec0-581b-84eb-b63b693ebc56")
+		(property "Reference" "R63"
+			(at 215.9 176.53 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 215.9 178.76 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 215.9 181.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 215.9 181.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 215.9 181.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "52bd9fb9-e8eb-55df-87e8-dc56c3184059")
+		)
+		(pin "2"
+			(uuid "85c4723f-d8c8-518e-9153-ee72ebf287a4")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "DRC_Power:GND")
 		(at 271.78 125.73 0)
 		(unit 1)
@@ -13900,6 +14541,101 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Buzzer")
+		(at 228.6 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ab0912a3-87ec-5a72-9851-c818631f7288")
+		(property "Reference" "BZ1"
+			(at 232.41 187.96 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PKHPS0013E4000-A2"
+			(at 228.6 196.85 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DRC_Power:Buzzer_Murata_PKHPS0013E4000-A2_D12.6mm_P5.00mm"
+			(at 228.6 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/PKHPS0013E4000-A2.pdf"
+			(at 228.6 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Murata external-drive 4 kHz THT piezoelectric sounder"
+			(at 228.6 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PKHPS0013E4000-A2"
+			(at 228.6 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 228.6 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Akizuki" "117520"
+			(at 228.6 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f67d1956-6301-54bc-96f9-6ae4143dd565")
+		)
+		(pin "2"
+			(uuid "8eec035f-5189-539f-a1ae-dd7fe61a2a7d")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "BZ1")
 					(unit 1)
 				)
 			)
@@ -14760,6 +15496,71 @@
 			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
 					(reference "#PWR2627")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DRC_Power:GND")
+		(at 255.27 190.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c88bad1d-d44e-523e-beac-57f9a30ecb9b")
+		(property "Reference" "#PWR2923"
+			(at 255.27 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 255.27 193.95 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 255.27 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f67eeed2-dbc4-5b52-a5b6-8ce9b1da2aac")
+		)
+		(instances
+			(project "DRC_POWER2026.ver.0.2.0"
+				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2/16dc8c8b-93f3-54d3-80b2-73c0ad2daf11"
+					(reference "#PWR2923")
 					(unit 1)
 				)
 			)

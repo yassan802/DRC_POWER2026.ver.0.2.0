@@ -1,0 +1,109 @@
+(footprint
+  "Buzzer_Murata_PKHPS0013E4000-A2_D12.6mm_P5.00mm"
+  (version 20241229)
+  (generator "pcbnew")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Murata PKHPS0013E4000-A2, THT, body D12.6mm max D13.1mm, H9.4mm max 9.9mm, pitch 5mm")
+  (tags "buzzer piezo sounder Murata PKHPS0013E4000-A2")
+  (property
+    "Reference"
+    "REF**"
+    (at 2.5 -7.65 0)
+    (layer "F.SilkS")
+    (uuid "3e2a4f4a-f0fb-5462-8333-91c2569f40d6")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property
+    "Value"
+    "Buzzer_Murata_PKHPS0013E4000-A2_D12.6mm_P5.00mm"
+    (at 2.5 7.65 0)
+    (layer "F.Fab")
+    (uuid "a6ac5cfc-a09b-5e8c-8f80-bf3bb9dff198")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (property
+    "Datasheet"
+    "https://akizukidenshi.com/goodsaffix/PKHPS0013E4000-A2.pdf"
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "3664e6c7-a5a4-5b13-907c-70a1f5818d31")
+    (effects (font (size 1.27 1.27) (thickness 0.15)))
+  )
+  (property
+    "Description"
+    ""
+    (at 0 0 0)
+    (unlocked yes)
+    (layer "F.Fab")
+    (hide yes)
+    (uuid "da21aa8e-af9e-5839-97f5-8cd32bd73599")
+    (effects (font (size 1.27 1.27) (thickness 0.15)))
+  )
+  (attr through_hole)
+  (fp_circle
+    (center 2.5 0)
+    (end 9.12 0)
+    (stroke (width 0.12) (type solid))
+    (fill no)
+    (layer "F.SilkS")
+    (uuid "47a610f6-bc1f-5a6e-9129-040a923d47c4")
+  )
+  (fp_circle
+    (center 2.5 0)
+    (end 9.35 0)
+    (stroke (width 0.05) (type solid))
+    (fill no)
+    (layer "F.CrtYd")
+    (uuid "b5787729-db71-5b15-8adf-f8458cc576cf")
+  )
+  (fp_circle
+    (center 2.5 0)
+    (end 3.5 0)
+    (stroke (width 0.1) (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "9f698e4b-3bca-5140-9bbb-b3734a5defe3")
+  )
+  (fp_circle
+    (center 2.5 0)
+    (end 8.8 0)
+    (stroke (width 0.1) (type solid))
+    (fill no)
+    (layer "F.Fab")
+    (uuid "e966f3c6-8df4-511a-a044-d8580332fdd6")
+  )
+  (fp_text
+    user
+    "${REFERENCE}"
+    (at 2.5 -2.43 0)
+    (layer "F.Fab")
+    (uuid "5b3f27cf-1cd7-54fc-850b-ca6dab68e851")
+    (effects (font (size 1 1) (thickness 0.15)))
+  )
+  (pad
+    "1"
+    thru_hole
+    rect
+    (at 0 0)
+    (size 1.85 1.85)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "3e0fd23a-f20d-5284-a9ad-2b61ab70f6d9")
+  )
+  (pad
+    "2"
+    thru_hole
+    circle
+    (at 5 0)
+    (size 1.85 1.85)
+    (drill 1.1)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no)
+    (uuid "46c1e151-982a-575c-a714-2f4ff0545b7f")
+  )
+  (embedded_fonts no)
+)

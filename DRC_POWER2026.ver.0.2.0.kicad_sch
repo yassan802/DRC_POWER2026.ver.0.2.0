@@ -6429,7 +6429,7 @@
 			(uuid "13d331a7-05db-4ffb-b2e8-18d5c3991e22")
 		)
 		(instances
-			(project ""
+			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "U4")
 					(unit 1)
@@ -10003,7 +10003,7 @@
 			(uuid "a25a3e86-6ad6-4ec1-8888-83746e199217")
 		)
 		(instances
-			(project ""
+			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "U5")
 					(unit 1)
@@ -10301,7 +10301,7 @@
 			(uuid "123c5f93-3833-46a7-87e1-35feaa599e30")
 		)
 		(instances
-			(project ""
+			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "D3")
 					(unit 1)
@@ -10940,7 +10940,7 @@
 			(uuid "0be4c456-6de9-4fdb-8c6c-7f087ece5fc4")
 		)
 		(instances
-			(project ""
+			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "F3")
 					(unit 1)
@@ -12426,7 +12426,7 @@
 			(uuid "43761478-0ffd-43c2-bc66-7344612f7e00")
 		)
 		(instances
-			(project ""
+			(project "DRC_POWER2026.ver.0.2.0"
 				(path "/fbc01400-f2e1-5f0b-ba21-0805191588c2"
 					(reference "U6")
 					(unit 1)
