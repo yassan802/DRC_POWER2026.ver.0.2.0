@@ -7833,7 +7833,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C23162"
 			(at 245.11 77.47 0)
 			(effects
 				(font
@@ -7850,7 +7850,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "0603WAF4701T5E"
 			(at 245.11 77.47 0)
 			(effects
 				(font
@@ -7859,7 +7859,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 245.11 77.47 0)
 			(effects
 				(font
@@ -7869,6 +7869,15 @@
 			)
 		)
 		(property "Assembly" "PCBA"
+			(at 245.11 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 245.11 77.47 0)
 			(effects
 				(font
@@ -11303,7 +11312,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C23162"
 			(at 113.03 77.47 0)
 			(effects
 				(font
@@ -11320,7 +11329,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-074K7L"
+		(property "MPN" "0603WAF4701T5E"
 			(at 113.03 77.47 0)
 			(effects
 				(font
@@ -11329,7 +11338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 113.03 77.47 0)
 			(effects
 				(font
@@ -11339,6 +11348,15 @@
 			)
 		)
 		(property "Assembly" "PCBA"
+			(at 113.03 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
 			(at 113.03 77.47 0)
 			(effects
 				(font
@@ -11414,7 +11432,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22940"
 			(at 223.52 123.19 90)
 			(effects
 				(font
@@ -11431,7 +11449,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-072K4L"
+		(property "MPN" "0603WAF2401T5E"
 			(at 223.52 123.19 90)
 			(effects
 				(font
@@ -11440,7 +11458,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 223.52 123.19 90)
 			(effects
 				(font
@@ -11458,6 +11476,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C22940"
+			(at 223.52 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Tolerance" "1%"
 			(at 223.52 123.19 90)
 			(effects
@@ -11467,7 +11494,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "0.125W 150V"
+		(property "Rating" "0.1W 75V"
 			(at 223.52 123.19 90)
 			(effects
 				(font
@@ -11509,7 +11536,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LTST-C190KRKT"
+		(property "Value" "KT-0603R"
 			(at 264.16 79.629 90)
 			(effects
 				(font
@@ -11527,7 +11554,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://optoelectronics.liteon.com/"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C2286"
 			(at 261.62 78.74 90)
 			(effects
 				(font
@@ -11544,7 +11571,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C190KRKT"
+		(property "MPN" "KT-0603R"
 			(at 261.62 78.74 90)
 			(effects
 				(font
@@ -11553,7 +11580,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Lite-On"
+		(property "Manufacturer" "Hubei KENTO"
 			(at 261.62 78.74 90)
 			(effects
 				(font
@@ -11563,6 +11590,15 @@
 			)
 		)
 		(property "Assembly" "PCBA"
+			(at 261.62 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2286"
 			(at 261.62 78.74 90)
 			(effects
 				(font
@@ -11787,7 +11823,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
 			(at 130.81 176.53 90)
 			(effects
 				(font
@@ -11804,7 +11840,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "0603WAF1003T5E"
 			(at 130.81 176.53 90)
 			(effects
 				(font
@@ -11813,7 +11849,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 130.81 176.53 90)
 			(effects
 				(font
@@ -11823,6 +11859,15 @@
 			)
 		)
 		(property "Assembly" "PCBA"
+			(at 130.81 176.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 130.81 176.53 90)
 			(effects
 				(font
@@ -12154,7 +12199,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LTST-C190KRKT"
+		(property "Value" "KT-0603R"
 			(at 132.08 79.629 90)
 			(effects
 				(font
@@ -12172,7 +12217,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://optoelectronics.liteon.com/"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C2286"
 			(at 129.54 78.74 90)
 			(effects
 				(font
@@ -12189,7 +12234,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C190KRKT"
+		(property "MPN" "KT-0603R"
 			(at 129.54 78.74 90)
 			(effects
 				(font
@@ -12198,7 +12243,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Lite-On"
+		(property "Manufacturer" "Hubei KENTO"
 			(at 129.54 78.74 90)
 			(effects
 				(font
@@ -12208,6 +12253,15 @@
 			)
 		)
 		(property "Assembly" "PCBA"
+			(at 129.54 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2286"
 			(at 129.54 78.74 90)
 			(effects
 				(font
