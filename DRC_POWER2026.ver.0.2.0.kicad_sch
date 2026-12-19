@@ -6671,7 +6671,7 @@
 				)
 			)
 		)
-		(property "Value" "IPT008N06NM5LF"
+		(property "Value" "IPT007N06N"
 			(at 76.2 27.3685 90)
 			(effects
 				(font
@@ -6688,7 +6688,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt008n06nm5lf-datasheet-en.pdf"
+		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IPT007N06N-DataSheet-v02_03-EN.pdf?fileId=db3a30433e9d5d11013e9e4618320118"
 			(at 76.2 39.37 90)
 			(effects
 				(font
@@ -6705,7 +6705,7 @@
 				)
 			)
 		)
-		(property "MPN" "IPT008N06NM5LFATMA1"
+		(property "MPN" "IPT007N06NATMA1"
 			(at 76.2 39.37 90)
 			(effects
 				(font
@@ -6732,7 +6732,16 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "60V; 0.8mohm max at VGS=10V; one FET per rail"
+		(property "LCSC" "C122552"
+			(at 76.2 39.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rating" "60V; 0.75mohm max at VGS=10V; one FET per rail"
 			(at 76.2 39.37 90)
 			(effects
 				(font
@@ -7318,7 +7327,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
 			(at 205.74 67.31 0)
 			(effects
 				(font
@@ -7335,7 +7344,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 205.74 67.31 0)
 			(effects
 				(font
@@ -7344,7 +7353,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 205.74 67.31 0)
 			(effects
 				(font
@@ -7354,6 +7363,15 @@
 			)
 		)
 		(property "Assembly" "PCBA"
+			(at 205.74 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 205.74 67.31 0)
 			(effects
 				(font
@@ -8365,7 +8383,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
 			(at 73.66 67.31 0)
 			(effects
 				(font
@@ -8382,7 +8400,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "0603WAF1002T5E"
 			(at 73.66 67.31 0)
 			(effects
 				(font
@@ -8391,7 +8409,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 73.66 67.31 0)
 			(effects
 				(font
@@ -8401,6 +8419,15 @@
 			)
 		)
 		(property "Assembly" "PCBA"
+			(at 73.66 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 73.66 67.31 0)
 			(effects
 				(font

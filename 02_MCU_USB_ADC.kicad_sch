@@ -13134,7 +13134,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C865532"
 			(at 156.21 119.38 0)
 			(effects
 				(font
@@ -13151,7 +13151,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD074K7L"
+		(property "MPN" "RT0805BRD074K7L"
 			(at 156.21 119.38 0)
 			(effects
 				(font
@@ -13178,6 +13178,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C865532"
+			(at 156.21 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Tolerance" "0.1%"
 			(at 156.21 119.38 0)
 			(effects
@@ -13187,7 +13196,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "0.1W 75V"
+		(property "Rating" "0.125W 25ppm/degC"
 			(at 156.21 119.38 0)
 			(effects
 				(font
@@ -15178,7 +15187,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.yageo.com/en/ProductSearch"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C865532"
 			(at 184.15 119.38 0)
 			(effects
 				(font
@@ -15195,7 +15204,7 @@
 				)
 			)
 		)
-		(property "MPN" "RT0603BRD074K7L"
+		(property "MPN" "RT0805BRD074K7L"
 			(at 184.15 119.38 0)
 			(effects
 				(font
@@ -15222,6 +15231,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C865532"
+			(at 184.15 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Tolerance" "0.1%"
 			(at 184.15 119.38 0)
 			(effects
@@ -15231,7 +15249,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "0.1W 75V"
+		(property "Rating" "0.125W 25ppm/degC"
 			(at 184.15 119.38 0)
 			(effects
 				(font
