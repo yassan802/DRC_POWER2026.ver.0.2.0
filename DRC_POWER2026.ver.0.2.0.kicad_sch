@@ -8549,7 +8549,7 @@
 				)
 			)
 		)
-		(property "Value" "IPT007N06N"
+		(property "Value" "IPT008N06NM5LF"
 			(at 208.28 27.3685 90)
 			(effects
 				(font
@@ -8566,7 +8566,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt007n06n-datasheet-en.pdf"
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt008n06nm5lf-datasheet-en.pdf"
 			(at 208.28 39.37 90)
 			(effects
 				(font
@@ -8583,7 +8583,7 @@
 				)
 			)
 		)
-		(property "MPN" "IPT007N06NATMA1"
+		(property "MPN" "IPT008N06NM5LFATMA1"
 			(at 208.28 39.37 90)
 			(effects
 				(font
@@ -8610,16 +8610,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C122552"
-			(at 208.28 39.37 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rating" "60V; 0.75mohm max at VGS=10V; one FET per rail"
+		(property "Rating" "60V; 0.8mohm max at VGS=10V; one FET per rail"
 			(at 208.28 39.37 90)
 			(effects
 				(font
@@ -12339,7 +12330,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u / 35V"
+		(property "Value" "2.2u / 10V"
 			(at 237.49 96.139 0)
 			(effects
 				(font
@@ -12348,7 +12339,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 234.95 95.25 0)
 			(effects
 				(font
@@ -12357,7 +12348,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL31B106KLHNNN.do"
+		(property "Datasheet" "https://www.murata.com/en-us/products/capacitor/mlcc"
 			(at 234.95 95.25 0)
 			(effects
 				(font
@@ -12374,7 +12365,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B106KLHNNNE"
+		(property "MPN" "GRM21BR71A225KA01L"
 			(at 234.95 95.25 0)
 			(effects
 				(font
@@ -12383,7 +12374,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata"
 			(at 234.95 95.25 0)
 			(effects
 				(font
@@ -12392,7 +12383,7 @@
 				(hide yes)
 			)
 		)
-		(property "Assembly" "Hand"
+		(property "Assembly" "PCBA"
 			(at 234.95 95.25 0)
 			(effects
 				(font
@@ -12401,7 +12392,7 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "35V X7R 10%"
+		(property "Rating" "10V X7R 10%"
 			(at 234.95 95.25 0)
 			(effects
 				(font
@@ -13238,7 +13229,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u / 50V"
+		(property "Value" "220n / 100V"
 			(at 226.06 66.929 0)
 			(effects
 				(font
@@ -13247,7 +13238,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 223.52 66.04 0)
 			(effects
 				(font
@@ -13256,7 +13247,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL21B105KBFNNN.do"
+		(property "Datasheet" "https://product.tdk.com/ja/search/capacitor/ceramic/mlcc/info?part_no=C3216X7R2A224K115AA"
 			(at 223.52 66.04 0)
 			(effects
 				(font
@@ -13273,7 +13264,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B105KBFNNNE"
+		(property "MPN" "C3216X7R2A224K115AA"
 			(at 223.52 66.04 0)
 			(effects
 				(font
@@ -13282,7 +13273,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "TDK"
 			(at 223.52 66.04 0)
 			(effects
 				(font
@@ -13300,16 +13291,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C28323"
-			(at 223.52 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Rating" "50V X7R 10%"
+		(property "Rating" "100V X7R 10%"
 			(at 223.52 66.04 0)
 			(effects
 				(font
